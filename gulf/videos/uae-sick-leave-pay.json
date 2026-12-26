@@ -1,0 +1,64 @@
+{
+  "slug": "uae-sick-leave-pay",
+  "title": "UAE sick leave pay: 8 days, AED 1,375 not 2,000. Why?",
+  "page": "/uae-sick-leave-calculator/",
+  "hook_type": "the-warning",
+  "hook_score": 77,
+  "hook": "Before you count your UAE sick pay, do not miss this: 8 days can pay AED 1,375, not 2,000. Which days?",
+  "caption": "In the UAE your sick days add up across the year, so a second illness does not start new full pay days 👇\nFree calculator: https://gulfdues.com/uae-sick-leave-calculator/\nArticle 31: after probation 15 days full pay, 30 days half pay, then 45 days unpaid. Tell your employer within 3 working days. Estimate, your employer or MOHRE gives the final figure.\n\n#uae #dubai #sickleave #sickpay #uaelabourlaw #uaejobs #abudhabi #expatlife #mohre",
+  "scenes": [
+    {
+      "type": "hook",
+      "text": "Before you count UAE sick pay",
+      "sub": "8 days can pay AED 1,375, not 2,000",
+      "sec": 4,
+      "say": "Before you count your U.A.E. sick pay: eight days can pay one thousand three hundred and seventy-five dirhams, not two thousand. Why?"
+    },
+    {
+      "type": "steps",
+      "title": "Sick days in the year (Article 31)",
+      "items": [
+        "Days 1 to 15: full pay",
+        "Days 16 to 45: half pay",
+        "Days 46 to 90: unpaid"
+      ],
+      "sec": 5,
+      "say": "After probation, sick days add up in the year. Fifteen full pay, thirty half pay, then unpaid."
+    },
+    {
+      "type": "chart",
+      "title": "Wage 7,500, 12 days used, 8 more",
+      "bars": [
+        [
+          "Wrong way",
+          2000
+        ],
+        [
+          "Right way",
+          1375
+        ]
+      ],
+      "unit": "AED",
+      "sec": 6,
+      "say": "Twelve days used. Three full pay days left, then five at half pay. One thousand three hundred and seventy-five dirhams, an estimate."
+    },
+    {
+      "type": "steps",
+      "title": "To get your sick pay",
+      "items": [
+        "Get a medical report",
+        "Tell your employer in 3 working days"
+      ],
+      "sec": 4,
+      "say": "Tell your employer within three working days, with a medical report."
+    },
+    {
+      "type": "cta",
+      "text": "Check yours free",
+      "url": "gulfdues.com",
+      "sec": 3,
+      "say": "Check yours free on gulf dues dot com."
+    }
+  ],
+  "voice": "am_adam"
+}

@@ -1,0 +1,57 @@
+{
+  "slug": "saudi-overtime-allowances",
+  "title": "Saudi overtime pay: SAR 416.25, not 337.50. Allowances count",
+  "page": "/saudi-overtime-calculator/",
+  "hook_type": "the-mistake",
+  "hook_score": 71,
+  "hook": "You are probably making this Saudi overtime mistake, and it can cost you SAR 78.75 a month. Why?",
+  "caption": "Saudi overtime is paid on your actual wage, not on basic only 👇\nFree calculator: https://gulfdues.com/saudi-overtime-calculator/\nArticle 107: the hourly actual wage plus 50% of the hourly basic wage, as HRSD works it out. Basic 3,000 and actual 4,050: 18 hours pay SAR 416.25, not 337.50. Estimate, your employer or HRSD gives the final figure.\n\n#saudiarabia #ksa #riyadh #jeddah #saudijobs #overtime #saudilabourlaw #expatlife #hrsd",
+  "scenes": [
+    {
+      "type": "hook",
+      "text": "The Saudi overtime mistake",
+      "sub": "It can cost you SAR 78.75 a month",
+      "sec": 4,
+      "say": "You are probably making this Saudi overtime mistake, and it can cost you seventy-eight riyals seventy-five a month. Why?"
+    },
+    {
+      "type": "steps",
+      "title": "Overtime under Article 107",
+      "items": [
+        "The hour on your actual wage",
+        "Plus half the basic hourly wage",
+        "Allowances count, not basic only"
+      ],
+      "sec": 6,
+      "say": "Article one hundred and seven pays the hour on your actual wage, basic plus allowances, then adds half of the basic hourly wage."
+    },
+    {
+      "type": "steps",
+      "title": "Basic 3,000, actual 4,050, 18 hours",
+      "items": [
+        "1.5 × basic: SAR 337.50",
+        "Article 107: SAR 416.25"
+      ],
+      "sec": 6,
+      "say": "Basic three thousand, actual four thousand and fifty riyals, eighteen hours. One and a half times basic pays three hundred and thirty-seven riyals fifty. The right way, four hundred and sixteen riyals twenty-five. An estimate."
+    },
+    {
+      "type": "steps",
+      "title": "Overtime too",
+      "items": [
+        "Every hour on Eid",
+        "Hours on official holidays"
+      ],
+      "sec": 4,
+      "say": "And every hour you work on Eid or an official holiday counts as overtime."
+    },
+    {
+      "type": "cta",
+      "text": "Check yours free",
+      "url": "gulfdues.com",
+      "sec": 3,
+      "say": "Check yours free on gulf dues dot com."
+    }
+  ],
+  "voice": "am_adam"
+}

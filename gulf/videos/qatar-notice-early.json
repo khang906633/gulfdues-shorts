@@ -1,0 +1,58 @@
+{
+  "slug": "qatar-notice-early",
+  "title": "Qatar notice period: quit 20 days early and owe QAR 3,333",
+  "page": "/guides/notice-period-in-qatar/",
+  "hook_type": "the-warning",
+  "hook_score": 71,
+  "hook": "You quit your Qatar notice early? It costs QAR 3,333. Why?",
+  "caption": "Resigning in Qatar? Skipping your notice costs basic wage, not your gratuity 👇\nThe rules: https://gulfdues.com/guides/notice-period-in-qatar/\nArticle 49 (2020): 1 month of notice under 2 years, 2 months after. The side that skips it owes the basic wage for the days not served. Basic QAR 5,000, 20 days skipped: about QAR 3,333. Estimate, the Ministry of Labour gives the final figure.\n\n#qatar #doha #qatarjobs #noticeperiod #resignation #qatarlabourlaw #expatlife #dohajobs",
+  "scenes": [
+    {
+      "type": "hook",
+      "text": "QAR 3,333",
+      "sub": "Owed if you skip 20 days of Qatar notice",
+      "sec": 4,
+      "say": "You quit your Qatar notice early? It costs three thousand three hundred and thirty-three riyals. Why?"
+    },
+    {
+      "type": "steps",
+      "title": "Notice (Article 49, 2020)",
+      "items": [
+        "Under 2 years: 1 month",
+        "2 years or more: 2 months",
+        "Give it in writing"
+      ],
+      "sec": 5,
+      "say": "Under two years, one month of notice. From two years, two months."
+    },
+    {
+      "type": "steps",
+      "title": "Basic QAR 5,000, 1 month notice",
+      "items": [
+        "You work 10 days, skip 20",
+        "5,000 ÷ 30 = 166.67 a day",
+        "166.67 × 20 = QAR 3,333"
+      ],
+      "sec": 6,
+      "say": "Basic five thousand, you skip twenty days. About one hundred and sixty-seven riyals a day, times twenty. An estimate."
+    },
+    {
+      "type": "steps",
+      "title": "Your gratuity is safe",
+      "items": [
+        "Skipping notice does not cancel it",
+        "Lost only on dismissal under Article 61"
+      ],
+      "sec": 4,
+      "say": "Your gratuity is not lost. Only Article sixty-one dismissal takes it."
+    },
+    {
+      "type": "cta",
+      "text": "Check yours free",
+      "url": "gulfdues.com",
+      "sec": 4,
+      "say": "Check yours free on gulf dues dot com, and subscribe for more Qatar rules."
+    }
+  ],
+  "voice": "am_adam"
+}

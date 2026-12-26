@@ -1,0 +1,58 @@
+{
+  "slug": "oman-two-rates",
+  "title": "Oman gratuity: two rates if you joined before 26 July 2023",
+  "page": "/oman-gratuity-calculator/",
+  "hook_type": "the-deadline",
+  "hook_score": 73,
+  "hook": "You worked in Oman before 26 July 2023? Why that date splits your gratuity in two.",
+  "caption": "Worked in Oman before 26 July 2023? Your gratuity is worked out at two rates 👇\nFree calculator: https://gulfdues.com/oman-gratuity-calculator/\nLabour Law 2023 (Royal Decree 53/2023): a month of basic a year; service before 26 July 2023 at the old rate, as the Ministry confirmed. Estimate, if you are in the Social Protection savings scheme the fund pays you instead.\n\n#oman #muscat #gratuity #omanjobs #endofservice #omanlabourlaw #expatlife #finalsettlement #salalah",
+  "scenes": [
+    {
+      "type": "hook",
+      "text": "In Oman before 26 July 2023?",
+      "sub": "That date splits your gratuity in two",
+      "sec": 4,
+      "say": "You worked in Oman before twenty-six July twenty twenty-three? That date splits your gratuity in two."
+    },
+    {
+      "type": "steps",
+      "title": "Two rates",
+      "items": [
+        "Before 26 July 2023: the old rate",
+        "Half a month a year for the first 3 years",
+        "From 26 July 2023: a month a year"
+      ],
+      "sec": 7,
+      "say": "Before it, the old rate: half a month a year for the first three years. After it, a full month a year."
+    },
+    {
+      "type": "chart",
+      "title": "Basic OMR 500, 2021 to 2025",
+      "bars": [
+        [
+          "Before",
+          641
+        ],
+        [
+          "After",
+          1219
+        ],
+        [
+          "Total",
+          1860
+        ]
+      ],
+      "unit": "OMR",
+      "sec": 7,
+      "say": "Basic five hundred rials, twenty twenty-one to twenty twenty-five: about six hundred and forty-one, plus one thousand two hundred and nineteen. About one thousand eight hundred and sixty."
+    },
+    {
+      "type": "cta",
+      "text": "Check yours free",
+      "url": "gulfdues.com",
+      "sec": 3,
+      "say": "Check yours free on gulf dues dot com."
+    }
+  ],
+  "voice": "am_adam"
+}

@@ -1,0 +1,61 @@
+{
+  "slug": "saudi-resign-7-years-6000",
+  "title": "Saudi end of service on resignation after 7 years on SAR 6,000: SAR 18,000",
+  "page": "/guides/saudi-end-of-service-resignation/",
+  "hook_type": "the-statistic",
+  "hook_score": 74,
+  "hook": "SAR 18,000 not 27,000: you lose SAR 9,000 if you resign after 7 years. Why?",
+  "embed_after": "| 7 | 27,000 | 18,000 |",
+  "caption": "Saudi Arabia: resign after 7 years on a SAR 6,000 wage 👇\nFree guide and calculator: https://gulfdues.com/guides/saudi-end-of-service-resignation/\nArticles 84 and 85: the full award is SAR 27,000, and if you resign after 5 to 10 years you get two thirds, SAR 18,000. Estimate, your employer or the labour office gives the final figure.\n\n#saudiarabia #ksa #riyadh #endofservice #eosb #saudijobs #saudilabourlaw #expatlife #jeddah #resignation",
+  "scenes": [
+    {
+      "type": "hook",
+      "text": "SAR 18,000",
+      "sub": "Saudi end of service if you resign after 7 years on SAR 6,000",
+      "sec": 4,
+      "say": "Eighteen thousand riyals. That is your Saudi end of service if you resign after seven years on a six thousand wage."
+    },
+    {
+      "type": "steps",
+      "title": "The full award (Article 84)",
+      "items": [
+        "Half a month for each of years 1 to 5",
+        "A full month for each year after",
+        "Full award: SAR 27,000"
+      ],
+      "sec": 6,
+      "say": "Article eighty-four. Half a month for each of the first five years, then a full month for every year after. After seven years that is twenty-seven thousand riyals."
+    },
+    {
+      "type": "steps",
+      "title": "If you resign (Article 85)",
+      "items": [
+        "Under 2 years: nothing",
+        "2 to 5 years: one third",
+        "5 to 10 years: two thirds",
+        "10 years or more: all"
+      ],
+      "sec": 6,
+      "say": "Article eighty-five. If you resign, under two years gets nothing, two to five years gets one third, five to ten years gets two thirds, and ten years or more gets all of it."
+    },
+    {
+      "type": "number",
+      "label": "7 years, wage SAR 6,000",
+      "value": 18000,
+      "prefix": "SAR ",
+      "note": "SAR 27,000 × 2/3",
+      "sec": 5,
+      "say": "Seven years is in the five to ten band. Twenty-seven thousand times two thirds is eighteen thousand riyals."
+    },
+    {
+      "type": "cta",
+      "text": "Check yours free",
+      "url": "gulfdues.com",
+      "sec": 4,
+      "say": "Check yours free on gulf dues dot com, and subscribe for more Saudi rules."
+    }
+  ],
+  "voice": "am_adam",
+  "experiment": "E1-look:A",
+  "look": "dark"
+}

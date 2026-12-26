@@ -1,0 +1,64 @@
+{
+  "slug": "qatar-friday-overtime",
+  "title": "Qatar Friday overtime on QAR 3,000 basic: QAR 250 or 150?",
+  "page": "/qatar-overtime-calculator/",
+  "hook_type": "the-comparison",
+  "hook_score": 59,
+  "hook": "Your Qatar Friday: QAR 250 or 150 for 8 hours? Which is right?",
+  "caption": "Worked a Friday in Qatar? You get another day off and extra pay 👇\nFree calculator: https://gulfdues.com/qatar-overtime-calculator/\nArticle 75: another day off, and the basic wage plus at least 150%. As written that is 250%: 8 hours on a QAR 3,000 basic is QAR 250. Some employers pay 150% in total, QAR 150. This point is not settled. Estimate.\n\n#qatar #doha #qatarjobs #overtime #overtimepay #qatarlabourlaw #expatlife #dohajobs",
+  "scenes": [
+    {
+      "type": "hook",
+      "text": "QAR 250 or 150?",
+      "sub": "8 Friday hours on a QAR 3,000 basic",
+      "sec": 4,
+      "say": "Your Qatar Friday: two hundred and fifty riyals or one hundred and fifty? Which is right?"
+    },
+    {
+      "type": "steps",
+      "title": "Friday work (Article 75)",
+      "items": [
+        "Another day off",
+        "Basic plus at least 150%",
+        "As written: 250% in total"
+      ],
+      "sec": 6,
+      "say": "Article seventy-five: another day off, plus basic and at least one hundred and fifty percent."
+    },
+    {
+      "type": "chart",
+      "title": "8 Friday hours at QAR 12.50",
+      "bars": [
+        [
+          "250%",
+          250
+        ],
+        [
+          "150%",
+          150
+        ]
+      ],
+      "unit": "QAR",
+      "sec": 6,
+      "say": "Twelve fifty an hour. Eight hours as the law is written: two hundred and fifty. Some employers pay one hundred and fifty."
+    },
+    {
+      "type": "steps",
+      "title": "Not settled yet",
+      "items": [
+        "Compare with your pay slip",
+        "Ask for your day off too"
+      ],
+      "sec": 4,
+      "say": "This is not settled. Check your pay slip, and your day off."
+    },
+    {
+      "type": "cta",
+      "text": "Check yours free",
+      "url": "gulfdues.com",
+      "sec": 4,
+      "say": "Check yours free on gulf dues dot com, and subscribe for more Qatar rules."
+    }
+  ],
+  "voice": "am_adam"
+}

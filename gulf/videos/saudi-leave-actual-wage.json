@@ -1,0 +1,57 @@
+{
+  "slug": "saudi-leave-actual-wage",
+  "title": "Saudi leave salary on actual wage: SAR 7,505.75, not 5,003.84",
+  "page": "/saudi-leave-salary-calculator/",
+  "hook_type": "the-question",
+  "hook_score": 71,
+  "hook": "Is your Saudi leave salary paid on basic or actual wage? Get it wrong and you lose SAR 2,500. Which?",
+  "caption": "Leaving your job in Saudi Arabia with leave days left? Check the wage they use 👇\nFree calculator: https://gulfdues.com/saudi-leave-salary-calculator/\nArticles 2 and 111: unused leave is paid on the actual wage, basic plus allowances, divided by 30 for a day. Actual 9,000 and 25.019 days: SAR 7,505.75. Estimate, your employer or HRSD gives the final figure.\n\n#saudiarabia #ksa #riyadh #jeddah #saudijobs #annualleave #leavesalary #saudilabourlaw #expatlife",
+  "scenes": [
+    {
+      "type": "hook",
+      "text": "Saudi leave salary: basic or actual?",
+      "sub": "The wrong one costs about SAR 2,500",
+      "sec": 4,
+      "say": "Is your Saudi leave salary paid on basic or actual wage? Get it wrong and you lose about two thousand five hundred riyals. Which?"
+    },
+    {
+      "type": "steps",
+      "title": "Leave salary (Articles 2, 111)",
+      "items": [
+        "Actual wage: basic plus allowances",
+        "Day's wage: actual ÷ 30",
+        "Times the days you have left"
+      ],
+      "sec": 6,
+      "say": "The law means the actual wage, basic plus allowances. Divide it by thirty, then times the days you have left."
+    },
+    {
+      "type": "steps",
+      "title": "Actual 9,000, basic 6,000, 25.019 days",
+      "items": [
+        "Basic only: SAR 5,003.84",
+        "Actual wage: SAR 7,505.75"
+      ],
+      "sec": 6,
+      "say": "Actual wage nine thousand, basic six thousand, twenty-five days left. On basic only, five thousand and three riyals. On the actual wage, seven thousand five hundred and five riyals seventy-five. An estimate."
+    },
+    {
+      "type": "steps",
+      "title": "Good to know (Article 109)",
+      "items": [
+        "21 days a year, 30 after 5 years",
+        "No cash for leave while employed"
+      ],
+      "sec": 5,
+      "say": "You earn twenty-one days a year, thirty after five years. Cash is paid only for the balance when the job ends."
+    },
+    {
+      "type": "cta",
+      "text": "Check yours free",
+      "url": "gulfdues.com",
+      "sec": 3,
+      "say": "Check yours free on gulf dues dot com."
+    }
+  ],
+  "voice": "am_adam"
+}

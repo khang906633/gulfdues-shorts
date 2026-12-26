@@ -1,0 +1,57 @@
+{
+  "slug": "oman-sick-leave-182",
+  "title": "Oman sick leave pay: 182 days a year, and what 40 days pay",
+  "page": "/guides/sick-leave-in-oman/",
+  "hook_type": "the-statistic",
+  "hook_score": 77,
+  "hook": "You get up to 182 sick days a year in Oman, but 40 of them cost you OMR 100. Why?",
+  "caption": "Off sick in Oman? Your pay drops in four steps 👇\nThe rules: https://gulfdues.com/guides/sick-leave-in-oman/\nArticle 82 (Labour Law 2023): up to 182 days a year on the gross wage, 21 days at 100%, then 75%, 50% and 35%. Bring a medical certificate. Estimate, your employer or the Ministry of Labour gives the final figure.\n\n#oman #muscat #omanjobs #sickleave #sickpay #omanlabourlaw #expatlife #salalah",
+  "scenes": [
+    {
+      "type": "hook",
+      "text": "182 sick days a year in Oman",
+      "sub": "But 40 of them cost you OMR 100",
+      "sec": 4,
+      "say": "You get up to one hundred and eighty-two sick days a year in Oman, but forty of them cost you one hundred rials. Why?"
+    },
+    {
+      "type": "steps",
+      "title": "Sick pay on gross (Article 82)",
+      "items": [
+        "Days 1 to 21: 100%",
+        "Days 22 to 35: 75%",
+        "Days 36 to 70: 50%",
+        "Days 71 to 182: 35%"
+      ],
+      "sec": 6,
+      "say": "Article eighty-two pays sick days on the gross wage in four steps. Full pay for twenty-one days, then seventy-five, fifty and thirty-five percent."
+    },
+    {
+      "type": "steps",
+      "title": "Gross OMR 500, 40 sick days",
+      "items": [
+        "Normal pay: OMR 666.67",
+        "Sick pay: OMR 566.67"
+      ],
+      "sec": 6,
+      "say": "On a gross wage of five hundred rials, forty sick days pay five hundred and sixty-six rials sixty-seven, not six hundred and sixty-six rials sixty-seven."
+    },
+    {
+      "type": "number",
+      "label": "Lost pay on those 40 days",
+      "value": 100,
+      "prefix": "OMR ",
+      "note": "Bring a medical certificate (Article 47)",
+      "sec": 4,
+      "say": "That is one hundred rials less, an estimate. Always bring a medical certificate."
+    },
+    {
+      "type": "cta",
+      "text": "Check yours free",
+      "url": "gulfdues.com",
+      "sec": 3,
+      "say": "Check yours free on gulf dues dot com."
+    }
+  ],
+  "voice": "am_adam"
+}

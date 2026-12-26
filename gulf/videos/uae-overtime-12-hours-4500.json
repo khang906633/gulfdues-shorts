@@ -1,0 +1,57 @@
+{
+  "slug": "uae-overtime-12-hours-4500",
+  "title": "UAE overtime pay for 12 hours on AED 4,500 basic: AED 281.25",
+  "page": "/guides/uae-overtime-pay-rules-examples/",
+  "hook_type": "the-statistic",
+  "hook_score": 61,
+  "hook": "You stay 12 hours late on a AED 4,500 basic: AED 281.25. Is that on your payslip?",
+  "embed_after": "- 12 normal overtime hours: 12 × 18.75 = 225, and 225 × 1.25 = **AED 281.25**.",
+  "caption": "UAE overtime: 12 extra hours on a AED 4,500 basic 👇\nFree guide and calculator: https://gulfdues.com/guides/uae-overtime-pay-rules-examples/\nArticle 19(2): the hourly wage on basic plus at least 25%. 4,500 ÷ 30 ÷ 8 = AED 18.75. 12 × 18.75 × 1.25 = AED 281.25. Estimate, your contract may pay more.\n\n#uae #dubai #overtime #overtimepay #uaejobs #uaelabourlaw #abudhabi #expatlife #mohre",
+  "scenes": [
+    {
+      "type": "hook",
+      "text": "AED 281.25",
+      "sub": "UAE overtime for 12 hours on AED 4,500 basic",
+      "sec": 4,
+      "say": "Two hundred and eighty-one dirhams twenty-five cents. That is your U.A.E. overtime for twelve hours on a four thousand five hundred basic."
+    },
+    {
+      "type": "steps",
+      "title": "The rule (Article 19)",
+      "items": [
+        "Overtime is paid on basic only",
+        "Hourly wage plus at least 25%",
+        "Night, 10 pm to 4 am: plus 50%"
+      ],
+      "sec": 6,
+      "say": "Article nineteen. Overtime is paid on your basic only, at the hourly wage plus at least twenty-five percent. At night, from ten p.m. to four a.m., it is fifty percent."
+    },
+    {
+      "type": "number",
+      "label": "12 hours, basic AED 4,500",
+      "value": 281.25,
+      "prefix": "AED ",
+      "note": "12 × AED 18.75 × 125%",
+      "sec": 6,
+      "say": "Four thousand five hundred divided by thirty, divided by eight, is eighteen dirhams seventy-five an hour. Twelve hours at one hundred and twenty-five percent is two hundred and eighty-one dirhams twenty-five."
+    },
+    {
+      "type": "steps",
+      "title": "Check your payslip",
+      "items": [
+        "Is it worked out on basic?",
+        "Keep a note of your hours"
+      ],
+      "sec": 4,
+      "say": "Check that your payslip uses your basic salary, and keep a note of your hours."
+    },
+    {
+      "type": "cta",
+      "text": "Check yours free",
+      "url": "gulfdues.com",
+      "sec": 4,
+      "say": "Check yours free on gulf dues dot com, and subscribe for more U.A.E. rules."
+    }
+  ],
+  "voice": "am_adam"
+}

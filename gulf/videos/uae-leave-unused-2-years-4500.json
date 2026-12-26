@@ -1,0 +1,58 @@
+{
+  "slug": "uae-leave-unused-2-years-4500",
+  "title": "UAE unused annual leave after 2 years on AED 4,500 basic: AED 3,000",
+  "page": "/guides/uae-annual-leave-rules/",
+  "hook_type": "the-statistic",
+  "hook_score": 72,
+  "hook": "AED 3,000 is what you lose if your leave is not paid on 4,500 basic. Do you know your balance?",
+  "embed_after": "| **Pay for unused leave** | **AED 3,000** |",
+  "caption": "UAE unused leave: 2 years of service, 40 days taken, AED 4,500 basic 👇\nFree guide and calculator: https://gulfdues.com/guides/uae-annual-leave-rules/\nArticle 29: 30 days of leave a year, and unused days are paid on basic salary when the job ends. 60 earned minus 40 taken is 20 days. 4,500 ÷ 30 × 20 = AED 3,000. Estimate, your contract may pay more.\n\n#uae #dubai #annualleave #leavesalary #uaejobs #uaelabourlaw #abudhabi #expatlife #mohre #finalsettlement",
+  "scenes": [
+    {
+      "type": "hook",
+      "text": "AED 3,000",
+      "sub": "UAE pay for 20 unused leave days on AED 4,500 basic",
+      "sec": 4,
+      "say": "Three thousand dirhams. That is your U.A.E. pay for twenty unused leave days on a four thousand five hundred basic."
+    },
+    {
+      "type": "steps",
+      "title": "The rule (Article 29)",
+      "items": [
+        "You earn 30 days of leave a year",
+        "Leave you took is taken off",
+        "Unused days are paid on BASIC"
+      ],
+      "sec": 6,
+      "say": "Article twenty-nine. You earn thirty days of leave a year. Take off the days you used. When the job ends, the unused days are paid on your basic salary."
+    },
+    {
+      "type": "steps",
+      "title": "Example: 2 years of service",
+      "items": [
+        "Earned: 30 × 2 = 60 days",
+        "Taken: 40 days",
+        "Left: 20 days"
+      ],
+      "sec": 5,
+      "say": "After two years you earned sixty days. You took forty. That leaves twenty days."
+    },
+    {
+      "type": "number",
+      "label": "20 days, basic AED 4,500",
+      "value": 3000,
+      "prefix": "AED ",
+      "note": "4,500 ÷ 30 × 20 days",
+      "sec": 5,
+      "say": "Four thousand five hundred divided by thirty is one hundred and fifty dirhams a day. Twenty days is three thousand dirhams."
+    },
+    {
+      "type": "cta",
+      "text": "Check yours free",
+      "url": "gulfdues.com",
+      "sec": 4,
+      "say": "Check yours free on gulf dues dot com, and subscribe for more U.A.E. rules."
+    }
+  ],
+  "voice": "am_adam"
+}

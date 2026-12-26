@@ -1,0 +1,50 @@
+{
+  "slug": "uae-overtime-rates",
+  "title": "UAE overtime pay: 125% and 150% on a AED 3,000 basic",
+  "page": "/uae-overtime-calculator/",
+  "hook_type": "the-statistic",
+  "hook_score": 75,
+  "hook": "AED 15.63 an hour: what you lose on every extra hour if you never check. Why?",
+  "caption": "Overtime in the UAE is paid above your normal hourly wage 👇\nFree calculator: https://gulfdues.com/uae-overtime-calculator/\nArticle 19: at least 125% for overtime, 150% from 10 pm to 4 am (not for shift workers) and on the rest day, or another day off. Estimate, your contract may pay more.\n\n#uae #dubai #overtime #uaejobs #uaelabourlaw #abudhabi #sharjah #expatlife #mohre",
+  "scenes": [
+    {
+      "type": "hook",
+      "text": "AED 15.63 an hour",
+      "sub": "What each extra hour pays on a 3,000 basic",
+      "sec": 4,
+      "say": "Fifteen dirhams sixty-three. What you lose on every extra hour if you never check."
+    },
+    {
+      "type": "steps",
+      "title": "Overtime (Article 19)",
+      "items": [
+        "Your hour: 3,000 ÷ 30 ÷ 8 = 12.50",
+        "Extra hour, 125%: AED 15.63",
+        "10 pm to 4 am, 150%: AED 18.75",
+        "Rest day, 150%: AED 18.75"
+      ],
+      "sec": 8,
+      "say": "Basic three thousand, eight hours a day: your hour is twelve fifty. An extra hour pays a quarter more, fifteen sixty-three. Ten p.m. to four a.m., or your rest day, half more: eighteen seventy-five."
+    },
+    {
+      "type": "steps",
+      "title": "One month of extra hours",
+      "items": [
+        "10 normal hours: AED 156.25",
+        "4 night hours: AED 75.00",
+        "8 rest day hours: AED 150.00",
+        "Total: AED 381.25"
+      ],
+      "sec": 6,
+      "say": "Twenty-two extra hours: three hundred and eighty-one dirhams twenty-five."
+    },
+    {
+      "type": "cta",
+      "text": "Check yours free",
+      "url": "gulfdues.com",
+      "sec": 3,
+      "say": "Check yours free on gulf dues dot com."
+    }
+  ],
+  "voice": "am_adam"
+}

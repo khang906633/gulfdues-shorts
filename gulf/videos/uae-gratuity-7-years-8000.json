@@ -1,0 +1,59 @@
+{
+  "slug": "uae-gratuity-7-years-8000",
+  "title": "UAE gratuity after 7 years on AED 8,000 basic: AED 44,000",
+  "page": "/uae-gratuity-calculator/",
+  "hook_type": "the-direct-address",
+  "hook": "You get AED 44,000 after 7 years in the UAE on a AED 8,000 basic. Check yours before you leave.",
+  "embed_after": "Daily wage AED 266.67. First 5 years: 21 × 5 = 105 days.",
+  "caption": "7 years in the UAE on a AED 8,000 basic? 👇\nFree calculator: https://gulfdues.com/uae-gratuity-calculator/\nArticle 51: 21 days of basic a year for years 1 to 5, then 30 days a year. 105 + 60 = 165 days x AED 266.67 = AED 44,000. Estimate.\n\n#uae #dubai #abudhabi #gratuity #uaejobs #uaelabourlaw #endofservice #finalsettlement #expatlife",
+  "scenes": [
+    {
+      "type": "hook",
+      "text": "AED 44,000",
+      "sub": "UAE gratuity: 7 years, AED 8,000 basic",
+      "sec": 4,
+      "say": "You get forty-four thousand dirhams after seven years in the U.A.E. on an eight thousand basic."
+    },
+    {
+      "type": "steps",
+      "title": "The rule (Article 51)",
+      "items": [
+        "Years 1 to 5: 21 days a year",
+        "After year 5: 30 days a year",
+        "On your basic only"
+      ],
+      "sec": 5,
+      "say": "Article fifty-one. Twenty-one days a year for the first five years, then thirty days a year, on basic only."
+    },
+    {
+      "type": "number",
+      "label": "Basic AED 8,000, 7 years",
+      "value": 44000,
+      "prefix": "AED ",
+      "note": "165 days × AED 266.67",
+      "sec": 6,
+      "say": "Five years at twenty-one is one hundred and five days. Two years at thirty is sixty. That is one hundred and sixty-five days, times two hundred and sixty-six dirhams sixty-seven."
+    },
+    {
+      "type": "steps",
+      "title": "Pay day",
+      "items": [
+        "Same if you resign",
+        "Due within 14 days"
+      ],
+      "sec": 4,
+      "say": "Your employer must pay within fourteen days of the end of the contract."
+    },
+    {
+      "type": "cta",
+      "text": "Check yours free",
+      "url": "gulfdues.com",
+      "sec": 4,
+      "say": "Check yours free on gulf dues dot com, and subscribe for more U.A.E. rules."
+    }
+  ],
+  "hook_score": 64,
+  "voice": "am_adam",
+  "experiment": "E1-look:A",
+  "look": "dark"
+}

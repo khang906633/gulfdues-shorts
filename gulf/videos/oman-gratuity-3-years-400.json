@@ -1,0 +1,57 @@
+{
+  "slug": "oman-gratuity-3-years-400",
+  "title": "Oman gratuity after 3 years on OMR 400 basic: OMR 1,200",
+  "page": "/guides/oman-gratuity-calculation-explained/",
+  "hook_type": "the-statistic",
+  "hook_score": 59,
+  "hook": "You joined in Oman after July 2023 on OMR 400 basic: OMR 1,200 after 3 years. Is your employer paying all of it?",
+  "embed_after": "::chart Gratuity at the new rate on a basic wage of OMR 400",
+  "caption": "Oman gratuity after 3 years on a OMR 400 basic 👇\nFree guide and calculator: https://gulfdues.com/guides/oman-gratuity-calculation-explained/\nArticle 61 (Royal Decree 53/2023): a month of basic wage for each year of service. 3 × 400 = OMR 1,200. For service that began after 31 July 2023; earlier service uses the old rate. Estimate.\n\n#oman #muscat #gratuity #omanjobs #endofservice #omanlabourlaw #expatlife #finalsettlement #salalah",
+  "scenes": [
+    {
+      "type": "hook",
+      "text": "OMR 1,200",
+      "sub": "Oman gratuity after 3 years on OMR 400 basic",
+      "sec": 4,
+      "say": "One thousand two hundred rials. That is your Oman gratuity after three years on a four hundred basic."
+    },
+    {
+      "type": "steps",
+      "title": "The rule (Article 61)",
+      "items": [
+        "One month of basic a year",
+        "Basic wage only, no allowances",
+        "Joined after 31 July 2023"
+      ],
+      "sec": 6,
+      "say": "Article sixty-one. One month of basic wage for each year of service, on basic only, with no allowances. This is for service that began after thirty-one July twenty twenty-three."
+    },
+    {
+      "type": "number",
+      "label": "3 years, basic OMR 400",
+      "value": 1200,
+      "prefix": "OMR ",
+      "note": "3 years × OMR 400",
+      "sec": 5,
+      "say": "Three years, times four hundred rials a month of basic, is one thousand two hundred rials."
+    },
+    {
+      "type": "steps",
+      "title": "Joined before July 2023?",
+      "items": [
+        "Older service uses the old rate",
+        "Check it with the calculator"
+      ],
+      "sec": 4,
+      "say": "If you joined before that date, the older part of your service uses the old rate."
+    },
+    {
+      "type": "cta",
+      "text": "Check yours free",
+      "url": "gulfdues.com",
+      "sec": 4,
+      "say": "Check yours free on gulf dues dot com, and subscribe for more Oman rules."
+    }
+  ],
+  "voice": "am_adam"
+}

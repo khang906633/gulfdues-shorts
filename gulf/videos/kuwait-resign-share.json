@@ -1,0 +1,49 @@
+{
+  "slug": "kuwait-resign-share",
+  "title": "Kuwait indemnity on resignation: what you lose at 7 years",
+  "page": "/kuwait-indemnity-calculator/",
+  "hook_type": "the-warning",
+  "hook_score": 66,
+  "hook": "Before you resign in Kuwait after 7 years, check this or you lose KWD 651.",
+  "caption": "Resigning in Kuwait? Your years of service decide how much indemnity you keep 👇\nFree calculator: https://gulfdues.com/kuwait-indemnity-calculator/\nArticle 53: resigning from an open contract, nothing under 3 years, half for 3 to 5, two thirds for 5 to 10, all from 10. Estimate, the day's wage here is the wage ÷ 26.\n\n#kuwait #kuwaitcity #indemnity #kuwaitjobs #endofservice #kuwaitlabourlaw #expatlife #resignation #q8",
+  "scenes": [
+    {
+      "type": "hook",
+      "text": "Resigning in Kuwait after 7 years?",
+      "sub": "Check this first or you lose KWD 651",
+      "sec": 4,
+      "say": "Before you resign in Kuwait after seven years, check this, or you lose six hundred and fifty-one dinars."
+    },
+    {
+      "type": "steps",
+      "title": "If you resign (Article 53)",
+      "items": [
+        "Under 3 years: nothing",
+        "3 to 5 years: half",
+        "5 to 10 years: two thirds",
+        "10 years or more: all of it"
+      ],
+      "sec": 6,
+      "say": "Resign under three years, nothing. Three to five, half. Five to ten, two thirds. Ten or more, all."
+    },
+    {
+      "type": "steps",
+      "title": "Wage KWD 400, 7 years",
+      "items": [
+        "Employer ends it: KWD 1,953.85",
+        "You resign: KWD 1,302.56",
+        "You lose: KWD 651.29"
+      ],
+      "sec": 7,
+      "say": "Four hundred dinars, seven years: about one thousand nine hundred and fifty-four in full. Resign, and you keep about one thousand three hundred and three."
+    },
+    {
+      "type": "cta",
+      "text": "Check yours free",
+      "url": "gulfdues.com",
+      "sec": 3,
+      "say": "Check yours free on gulf dues dot com."
+    }
+  ],
+  "voice": "am_adam"
+}

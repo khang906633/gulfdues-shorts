@@ -1,0 +1,58 @@
+{
+  "slug": "saudi-unused-leave-30-days-5000",
+  "title": "Saudi unused leave pay after 5 years on SAR 5,000 wage: SAR 5,000",
+  "page": "/guides/saudi-annual-leave-rules/",
+  "hook_type": "the-statistic",
+  "hook": "You get SAR 5,000 for 30 unused leave days in Saudi Arabia on a SAR 5,000 wage. Check yours before you leave.",
+  "caption": "30 unused leave days in Saudi Arabia on a SAR 5,000 wage? 👇\nFree guide: https://gulfdues.com/guides/saudi-annual-leave-rules/\nArticles 109 and 111: unused leave is paid when the job ends, on the actual wage (basic plus allowances). SAR 5,000 ÷ 30 = SAR 166.67 a day x 30 days = SAR 5,000. Estimate.\n\n#saudiarabia #ksa #riyadh #annualleave #saudilabourlaw #endofservice #expatlife #saudijobs",
+  "scenes": [
+    {
+      "type": "hook",
+      "text": "SAR 5,000",
+      "sub": "Saudi unused leave: 30 days, SAR 5,000 wage",
+      "sec": 4,
+      "say": "Five thousand riyals. That is what thirty unused leave days pay in Saudi Arabia on a five thousand wage."
+    },
+    {
+      "type": "steps",
+      "title": "The rule (Articles 109 and 111)",
+      "items": [
+        "After 5 years: 30 days a year",
+        "Unused days are paid when you leave",
+        "On your actual wage, not basic only"
+      ],
+      "sec": 6,
+      "say": "Article one hundred and nine gives thirty days a year after five years with the same employer. Article one hundred and eleven pays every unused day when the job ends, on your actual wage."
+    },
+    {
+      "type": "number",
+      "label": "Wage SAR 5,000, 30 days",
+      "value": 5000,
+      "prefix": "SAR ",
+      "note": "30 days × SAR 166.67",
+      "sec": 6,
+      "say": "Five thousand divided by thirty is one hundred and sixty-six riyals sixty-seven a day. Times thirty days is five thousand riyals."
+    },
+    {
+      "type": "steps",
+      "title": "Keep a record",
+      "items": [
+        "Note your leave balance",
+        "Not paid in cash while you work"
+      ],
+      "sec": 4,
+      "say": "While you work, the law does not let you swap leave for cash. So keep a record of your balance."
+    },
+    {
+      "type": "cta",
+      "text": "Check yours free",
+      "url": "gulfdues.com",
+      "sec": 4,
+      "say": "Check yours free on gulf dues dot com, and subscribe for more Saudi rules."
+    }
+  ],
+  "experiment": "E1-look:B",
+  "look": "bright",
+  "hook_score": 64,
+  "voice": "am_adam"
+}

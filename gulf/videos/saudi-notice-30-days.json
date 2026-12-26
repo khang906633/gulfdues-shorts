@@ -1,0 +1,63 @@
+{
+  "slug": "saudi-notice-30-days",
+  "title": "Saudi notice period since 2025: 30 days, not 60, if you resign",
+  "page": "/guides/saudi-notice-period-rules/",
+  "hook_type": "the-deadline",
+  "hook_score": 86,
+  "hook": "Since 19 February 2025 your Saudi notice is 30 days, not 60. Before you resign, what could it cost you?",
+  "caption": "Resigning in Saudi Arabia? Your notice changed on 19 February 2025 👇\nThe rules: https://gulfdues.com/guides/saudi-notice-period-rules/\nArticle 75: a monthly paid worker on an open contract gives 30 days, the employer gives 60. Skip it and you owe the wage for the days not served (Article 76). Estimate, your employer or HRSD gives the final figure.\n\n#saudiarabia #ksa #riyadh #jeddah #saudijobs #noticeperiod #resignation #saudilabourlaw #expatlife",
+  "scenes": [
+    {
+      "type": "hook",
+      "text": "Saudi notice since 19 Feb 2025",
+      "sub": "30 days, not 60, if you resign",
+      "sec": 4,
+      "say": "Since nineteen February twenty twenty-five, your Saudi notice is thirty days, not sixty. Before you resign, what could it cost you?"
+    },
+    {
+      "type": "chart",
+      "title": "Notice days since 2025",
+      "bars": [
+        [
+          "You resign",
+          30
+        ],
+        [
+          "Employer",
+          60
+        ]
+      ],
+      "unit": "",
+      "sec": 6,
+      "say": "Article seventy-five: a monthly paid worker on an open contract now gives thirty days. The employer still gives sixty."
+    },
+    {
+      "type": "number",
+      "label": "Skip 30 days on SAR 6,000",
+      "value": 6000,
+      "prefix": "SAR ",
+      "note": "You owe it to the employer (Article 76)",
+      "sec": 5,
+      "say": "Leave without serving it, on a six thousand riyal wage, and you owe the employer six thousand riyals. An estimate."
+    },
+    {
+      "type": "steps",
+      "title": "To resign (Article 79 bis)",
+      "items": [
+        "Write it down",
+        "No answer in 30 days: accepted",
+        "You can withdraw in 7 days"
+      ],
+      "sec": 5,
+      "say": "Resign in writing. If the employer does not answer in thirty days, it counts as accepted."
+    },
+    {
+      "type": "cta",
+      "text": "Check yours free",
+      "url": "gulfdues.com",
+      "sec": 3,
+      "say": "Check yours free on gulf dues dot com."
+    }
+  ],
+  "voice": "am_adam"
+}

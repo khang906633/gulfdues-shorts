@@ -1,0 +1,64 @@
+{
+  "slug": "oman-leave-gross",
+  "title": "Oman unused leave is paid on gross: OMR 270, not 180",
+  "page": "/oman-leave-salary-calculator/",
+  "hook_type": "contrarian-flip",
+  "hook_score": 82,
+  "hook": "Everyone says your Oman leave is paid on basic. Before you agree, know it can cost you OMR 90. Why?",
+  "caption": "Leaving your job in Oman? Your unused leave is paid on the gross wage 👇\nFree calculator: https://gulfdues.com/oman-leave-salary-calculator/\nArticle 81 (Labour Law 2023): the balance at the end of service is paid on the gross wage. Basic only if you cash days in while working, with your written consent. Estimate, your employer or the Ministry of Labour gives the final figure.\n\n#oman #muscat #omanjobs #annualleave #leavesalary #omanlabourlaw #expatlife #finalsettlement #salalah",
+  "scenes": [
+    {
+      "type": "hook",
+      "text": "Oman leave paid on basic?",
+      "sub": "Not when your job ends",
+      "sec": 4,
+      "say": "Everyone says your Oman leave is paid on basic. Before you agree, know it can cost you ninety rials. Why?"
+    },
+    {
+      "type": "steps",
+      "title": "Leave pay (Article 81)",
+      "items": [
+        "Job ends: on the gross wage",
+        "Cashed in while working: basic",
+        "Basic only with your written consent"
+      ],
+      "sec": 6,
+      "say": "Under the twenty twenty-three law, leave left when your job ends is paid on the gross wage. Basic is used only if you cash it in while working, and agree in writing."
+    },
+    {
+      "type": "chart",
+      "title": "Gross 450, basic 300, 18 days",
+      "bars": [
+        [
+          "Job ends",
+          270
+        ],
+        [
+          "Cashed in",
+          180
+        ]
+      ],
+      "unit": "OMR",
+      "sec": 6,
+      "say": "Gross four hundred and fifty rials, basic three hundred, eighteen days left. When the job ends, two hundred and seventy rials. Cashed in while working, one hundred and eighty. An estimate."
+    },
+    {
+      "type": "steps",
+      "title": "To get the gross wage",
+      "items": [
+        "Take the leave",
+        "Or keep it until the job ends"
+      ],
+      "sec": 4,
+      "say": "Take the leave, or keep it until the job ends. Both pay the gross wage."
+    },
+    {
+      "type": "cta",
+      "text": "Check yours free",
+      "url": "gulfdues.com",
+      "sec": 3,
+      "say": "Check yours free on gulf dues dot com."
+    }
+  ],
+  "voice": "am_adam"
+}

@@ -1,0 +1,59 @@
+{
+  "slug": "qatar-loan-deduction-10-percent-6000",
+  "title": "Qatar salary deduction for a loan on QAR 6,000 wage: QAR 600 a month",
+  "page": "/guides/salary-deductions-qatar/",
+  "hook_type": "the-direct-address",
+  "hook": "You can lose at most QAR 600 a month on a QAR 6,000 wage for a loan in Qatar. Check your payslip.",
+  "embed_after": "- The most a month is 10% x 6,000 = **QAR 600**.",
+  "caption": "Qatar loan deduction on a QAR 6,000 wage 👇\nFree guide: https://gulfdues.com/guides/salary-deductions-qatar/\nArticle 70: at most 10% of your wage a month to repay a loan, and no interest. 6,000 x 10% = QAR 600. Estimate.\n\n#qatar #doha #qatarjobs #salary #qatarlabourlaw #salarydeduction #loan #expatlife",
+  "scenes": [
+    {
+      "type": "hook",
+      "text": "QAR 600",
+      "sub": "Qatar: the most a loan can take from a QAR 6,000 wage each month",
+      "sec": 4,
+      "say": "You can lose at most six hundred riyals a month for a loan, on a six thousand wage."
+    },
+    {
+      "type": "steps",
+      "title": "The rule (Article 70)",
+      "items": [
+        "Loan from your employer",
+        "At most 10% of your wage a month",
+        "No interest allowed"
+      ],
+      "sec": 5,
+      "say": "Article seventy. An employer loan can take at most ten percent of your wage each month, and no interest may be added."
+    },
+    {
+      "type": "number",
+      "label": "Wage QAR 6,000, a month",
+      "value": 600,
+      "prefix": "QAR ",
+      "note": "6,000 × 10%",
+      "sec": 5,
+      "say": "Six thousand riyals times ten percent is six hundred riyals a month. A loan of twelve thousand riyals then takes twenty months."
+    },
+    {
+      "type": "steps",
+      "title": "Which wage?",
+      "items": [
+        "Total wage, not basic only",
+        "Basic 4,000 would give only QAR 400"
+      ],
+      "sec": 4,
+      "say": "The limit uses your total wage. Counting basic only would wrongly give four hundred riyals."
+    },
+    {
+      "type": "cta",
+      "text": "Check yours free",
+      "url": "gulfdues.com",
+      "sec": 4,
+      "say": "Check yours free on gulf dues dot com, and subscribe for more Qatar rules."
+    }
+  ],
+  "hook_score": 55,
+  "voice": "am_adam",
+  "experiment": "E1-look:B",
+  "look": "bright"
+}

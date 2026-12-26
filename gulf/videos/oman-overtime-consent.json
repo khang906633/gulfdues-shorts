@@ -1,0 +1,57 @@
+{
+  "slug": "oman-overtime-consent",
+  "title": "Oman overtime: agreed or not? OMR 36.88 or 51.88, same hours",
+  "page": "/oman-overtime-calculator/",
+  "hook_type": "the-comparison",
+  "hook_score": 74,
+  "hook": "Did you agree to your Oman overtime? If you never agreed, you could lose OMR 15 at the low rate. Which is yours?",
+  "caption": "Overtime in Oman pays more when you did not agree to it 👇\nFree calculator: https://gulfdues.com/oman-overtime-calculator/\nArticles 71 and 72 (Labour Law 2023), on the basic wage: agreed 125% by day and 150% from 9 pm to 5 am; without consent 150% and 175%. Estimate, your employer or the Ministry of Labour gives the final figure.\n\n#oman #muscat #omanjobs #overtime #overtimepay #omanlabourlaw #expatlife #salalah",
+  "scenes": [
+    {
+      "type": "hook",
+      "text": "Did you agree to your overtime?",
+      "sub": "In Oman the wrong rate costs you OMR 15",
+      "sec": 4,
+      "say": "Did you agree to your Oman overtime? If you never agreed, you could lose fifteen rials at the low rate. Which is yours?"
+    },
+    {
+      "type": "steps",
+      "title": "On basic (Articles 71, 72)",
+      "items": [
+        "Agreed: 125% day, 150% night",
+        "Not agreed: 150% day, 175% night",
+        "Night is 9 pm to 5 am"
+      ],
+      "sec": 6,
+      "say": "Agreed overtime pays one hundred and twenty-five percent by day, one hundred and fifty at night. Without your consent, one hundred and fifty and one hundred and seventy-five. Night is nine p.m. to five a.m."
+    },
+    {
+      "type": "steps",
+      "title": "Basic 300: 10 day, 6 night hours, 1 rest day",
+      "items": [
+        "Agreed: OMR 36.88",
+        "Not agreed: OMR 51.88"
+      ],
+      "sec": 6,
+      "say": "Basic three hundred rials, ten day hours, six night hours and one rest day. Agreed, thirty-six rials eighty-eight. Without consent, fifty-one rials eighty-eight. An estimate."
+    },
+    {
+      "type": "steps",
+      "title": "Keep a record",
+      "items": [
+        "Date and time of each extra hour",
+        "Did you agree or not"
+      ],
+      "sec": 4,
+      "say": "Write down every extra hour, and whether you agreed to it."
+    },
+    {
+      "type": "cta",
+      "text": "Check yours free",
+      "url": "gulfdues.com",
+      "sec": 3,
+      "say": "Check yours free on gulf dues dot com."
+    }
+  ],
+  "voice": "am_adam"
+}

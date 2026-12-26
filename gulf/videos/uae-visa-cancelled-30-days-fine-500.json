@@ -1,0 +1,58 @@
+{
+  "slug": "uae-visa-cancelled-30-days-fine-500",
+  "title": "UAE visa cancelled: leave in 30 days or pay AED 50 a day, 10 days = AED 500",
+  "page": "/guides/visa-cancellation-uae/",
+  "hook_type": "the-deadline",
+  "hook_score": 65,
+  "hook": "Your UAE visa is cancelled. You have 30 days to leave, then you lose AED 50 every day. Do you know your date?",
+  "embed_after": "**Example:** you stay 10 days past a 30-day grace period. 10 × AED 50 = AED 500.",
+  "caption": "UAE visa cancelled? Know your last day 👇\nFree guide: https://gulfdues.com/guides/visa-cancellation-uae/\nCabinet Resolution 65 of 2022, Article 64: most residents get 30 days, then ICP charges AED 50 a day. 10 days late x AED 50 = AED 500. Estimate, check your own file on the ICP or GDRFA app.\n\n#uae #dubai #abudhabi #visacancellation #overstayfine #uaevisa #uaejobs #expatlife #icp",
+  "experiment": "E2-angle:B",
+  "look": "dark",
+  "scenes": [
+    {
+      "type": "hook",
+      "text": "30 days",
+      "sub": "UAE visa cancelled: then AED 50 a day",
+      "sec": 4,
+      "say": "Thirty days. That is how long most residents can stay in the U.A.E. after a visa is cancelled. Then it costs fifty dirhams a day."
+    },
+    {
+      "type": "steps",
+      "title": "The rule (Article 64)",
+      "items": [
+        "Most residents: 30 days to leave",
+        "After that: AED 50 for each day (ICP)"
+      ],
+      "sec": 6,
+      "say": "Article sixty-four. Most residents get thirty days after the cancellation. After that, I.C.P. charges fifty dirhams for each day you stay."
+    },
+    {
+      "type": "number",
+      "label": "10 days past the 30 days",
+      "value": 500,
+      "prefix": "AED ",
+      "note": "10 days × AED 50",
+      "sec": 6,
+      "say": "Stay ten days past the thirty and you owe ten times fifty. Five hundred dirhams."
+    },
+    {
+      "type": "steps",
+      "title": "Know your date",
+      "items": [
+        "Some get 60, 90 or 180 days",
+        "Check your file on the ICP or GDRFA app"
+      ],
+      "sec": 5,
+      "say": "Some residents get sixty, ninety or one hundred and eighty days. Check your own date on the I.C.P. or G.D.R.F.A. app."
+    },
+    {
+      "type": "cta",
+      "text": "Check yours free",
+      "url": "gulfdues.com",
+      "sec": 4,
+      "say": "Check yours free on gulf dues dot com, and subscribe for more U.A.E. rules."
+    }
+  ],
+  "voice": "am_adam"
+}

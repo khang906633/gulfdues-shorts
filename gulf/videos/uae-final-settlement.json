@@ -1,0 +1,64 @@
+{
+  "slug": "uae-final-settlement",
+  "caption": "Leaving your job in the UAE? Your final settlement is more than gratuity 👇\nFree calculator: gulfdues.com\n\nGratuity + unused leave (on basic) + unpaid salary (full wage), what you owe. Must be paid within 14 days. Estimate, your employer or MOHRE gives the final figure.\n\n#uae #dubai #finalsettlement #gratuity #uaejobs #abudhabi #sharjah #expatlife #uaelabourlaw #resignation",
+  "scenes": [
+    {
+      "type": "hook",
+      "text": "Leaving your job in the UAE?",
+      "sub": "Your final settlement is more than just gratuity",
+      "sec": 3,
+      "say": "Leaving your job in the U.A.E.? Your final settlement is more than just gratuity."
+    },
+    {
+      "type": "steps",
+      "title": "Your final settlement",
+      "items": [
+        "Gratuity (basic salary)",
+        "Unused leave (basic salary)",
+        "Unpaid days (full salary)",
+        "Minus what you owe"
+      ],
+      "sec": 6,
+      "say": "It is your gratuity, plus unused leave on your basic salary, plus unpaid days on your full salary, minus anything you owe."
+    },
+    {
+      "type": "chart",
+      "title": "6 years, basic AED 5,000",
+      "bars": [
+        [
+          "Gratuity",
+          22500
+        ],
+        [
+          "Leave",
+          1667
+        ],
+        [
+          "Salary",
+          4000
+        ]
+      ],
+      "unit": "AED",
+      "sec": 5,
+      "say": "Six years on a basic of five thousand dirhams: twenty-two thousand five hundred gratuity, plus leave, plus salary owed."
+    },
+    {
+      "type": "number",
+      "label": "Total after AED 1,000 advance",
+      "value": 27167,
+      "prefix": "AED ",
+      "note": "Must be paid within 14 days",
+      "sec": 4,
+      "say": "After a one thousand dirham advance, that is twenty-seven thousand one hundred sixty-seven dirhams, and it must be paid within fourteen days."
+    },
+    {
+      "type": "cta",
+      "text": "Work out yours, free",
+      "url": "gulfdues.com",
+      "sec": 3,
+      "say": "Work out yours free, on gulf dues dot com."
+    }
+  ],
+  "voice": "am_adam",
+  "title": "UAE final settlement: what you get when you leave your job"
+}

@@ -1,0 +1,58 @@
+{
+  "slug": "kuwait-notice-pay-3-months-500",
+  "title": "Kuwait notice pay if your employer skips notice on KWD 500 wage: KWD 1,500",
+  "page": "/guides/kuwait-notice-period-rules/",
+  "hook_type": "the-statistic",
+  "hook_score": 63,
+  "hook": "Your Kuwait employer skips notice on a KWD 500 wage. It owes you KWD 1,500, but do you know why?",
+  "embed_after": "| KWD 500 | KWD 500 | KWD 1,500 |",
+  "caption": "Kuwait: employer ends your job with no notice, wage KWD 500 👇\nFree guide: https://gulfdues.com/guides/kuwait-notice-period-rules/\nArticle 44: monthly-paid staff get 3 months of notice. If the employer skips it, it pays 3 x KWD 500 = KWD 1,500. Estimate.\n\n#kuwait #kuwaitjobs #kuwaitlabourlaw #noticeperiod #noticepay #gulfjobs #expatlife #workerrights",
+  "experiment": "E2-angle:A",
+  "look": "dark",
+  "scenes": [
+    {
+      "type": "hook",
+      "text": "KWD 1,500",
+      "sub": "Kuwait notice pay, KWD 500 wage",
+      "sec": 4,
+      "say": "One thousand five hundred dinars. That is the notice pay in Kuwait when the employer skips notice, on a five hundred dinar wage."
+    },
+    {
+      "type": "steps",
+      "title": "The rule (Article 44)",
+      "items": [
+        "Monthly-paid staff: 3 months of notice",
+        "No notice: the employer pays 3 months of wage"
+      ],
+      "sec": 6,
+      "say": "Article forty-four. A monthly-paid worker gets three months of notice. If the employer skips it, it pays you the wage for those three months."
+    },
+    {
+      "type": "number",
+      "label": "Wage KWD 500, no notice",
+      "value": 1500,
+      "prefix": "KWD ",
+      "note": "3 months × KWD 500",
+      "sec": 6,
+      "say": "Three months times five hundred dinars. One thousand five hundred dinars, on top of your other dues."
+    },
+    {
+      "type": "steps",
+      "title": "It works both ways",
+      "items": [
+        "You leave with no notice: the employer may claim 3 months",
+        "Your contract can add days, never fewer"
+      ],
+      "sec": 5,
+      "say": "It works both ways. If you leave without notice, the employer may claim three months of your wage from you."
+    },
+    {
+      "type": "cta",
+      "text": "Check yours free",
+      "url": "gulfdues.com",
+      "sec": 4,
+      "say": "Check yours free on gulf dues dot com, and subscribe for more Kuwait rules."
+    }
+  ],
+  "voice": "am_adam"
+}

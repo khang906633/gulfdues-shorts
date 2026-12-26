@@ -1,0 +1,59 @@
+{
+  "slug": "uae-absconding-report-7-days-ban",
+  "title": "UAE absconding report: absent more than 7 days, 1 year work permit ban",
+  "page": "/guides/labour-ban-uae/",
+  "hook_type": "the-deadline",
+  "hook_score": 63,
+  "hook": "Your UAE employer says you were gone 8 days. The report can cost you a 1 year work ban, so do you know the 7 day rule?",
+  "embed_after": "Seven days exactly is not enough, because the resolution says \"more than\".",
+  "caption": "UAE: absent from work for days? Know the 7 day line 👇\nFree guide: https://gulfdues.com/guides/labour-ban-uae/\nMinisterial Resolution 47 of 2022, Article 6: an absconding report needs more than 7 consecutive days of absence. Article 8: if it is proven true, no new work permit for 1 year. Estimate, ask MOHRE on 80084 about your case.\n\n#uae #dubai #abudhabi #labourban #absconding #mohre #uaejobs #uaelabourlaw #expatlife",
+  "experiment": "E2-angle:B",
+  "look": "dark",
+  "scenes": [
+    {
+      "type": "hook",
+      "text": "7 days",
+      "sub": "UAE absent more than 7 days: absconding report",
+      "sec": 4,
+      "say": "More than seven days. That is how long you must be absent in the U.A.E. before your employer can file an absconding report."
+    },
+    {
+      "type": "steps",
+      "title": "The rule (Resolution 47)",
+      "items": [
+        "Article 6: absent more than 7 days in a row",
+        "Seven days exactly is not enough",
+        "Article 8: report proven true = 1 year ban"
+      ],
+      "sec": 7,
+      "say": "Article six. The employer can report you after more than seven days in a row without a lawful reason. Exactly seven is not enough. Article eight. If the report is proven true, you get no new work permit for one year."
+    },
+    {
+      "type": "number",
+      "label": "No new work permit",
+      "value": 1,
+      "prefix": "",
+      "note": "year, counted from the day you left",
+      "sec": 5,
+      "say": "The ban is one year. It is counted from the day you left, not the day of the report."
+    },
+    {
+      "type": "steps",
+      "title": "A report can be cancelled",
+      "items": [
+        "Article 7: you were present or on legal leave",
+        "Complain to MOHRE on 80084, with proof of dates"
+      ],
+      "sec": 5,
+      "say": "Article seven. M.O.H.R.E. can cancel the report, for example if you were at work or on legal leave. Complain on eighty zero eighty-four, with proof of your dates."
+    },
+    {
+      "type": "cta",
+      "text": "Check yours free",
+      "url": "gulfdues.com",
+      "sec": 4,
+      "say": "Check yours free on gulf dues dot com, and subscribe for more U.A.E. rules."
+    }
+  ],
+  "voice": "am_adam"
+}

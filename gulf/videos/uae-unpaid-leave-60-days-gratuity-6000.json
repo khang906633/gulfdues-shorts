@@ -1,0 +1,58 @@
+{
+  "slug": "uae-unpaid-leave-60-days-gratuity-6000",
+  "title": "UAE unpaid leave 60 days cuts gratuity on AED 6,000 basic: AED 690.41",
+  "page": "/guides/unpaid-leave-uae/",
+  "hook_type": "the-statistic",
+  "hook_score": 64,
+  "hook": "60 unpaid days cost you AED 690.41 of gratuity in the UAE. Did your employer count them?",
+  "embed_after": "The 60 unpaid days cost **AED 690.41** of gratuity.",
+  "caption": "60 days of unpaid leave in the UAE, basic AED 6,000, 4 years 👇\nFree guide: https://gulfdues.com/guides/unpaid-leave-uae/\nArticles 33(2) and 51(4): unpaid days are not service. 4,200 x 1,400 ÷ 365 = AED 16,109.59 instead of AED 16,800, so AED 690.41 less. Estimate.\n\n#uae #dubai #abudhabi #unpaidleave #gratuity #uaejobs #uaelabourlaw #expatlife #workerrights",
+  "experiment": "E1-look:B",
+  "look": "bright",
+  "scenes": [
+    {
+      "type": "hook",
+      "text": "AED 690.41",
+      "sub": "UAE gratuity lost for 60 unpaid days, AED 6,000 basic",
+      "sec": 4,
+      "say": "Six hundred and ninety dirhams and forty-one fils. That is the gratuity you lose in the U.A.E. for sixty unpaid days on a six thousand basic."
+    },
+    {
+      "type": "steps",
+      "title": "The rule (Articles 33 and 51)",
+      "items": [
+        "Unpaid leave is not service",
+        "Unpaid days are left out of gratuity"
+      ],
+      "sec": 6,
+      "say": "Articles thirty-three and fifty-one. Days of leave without pay are not counted as service, so they are taken out of your gratuity."
+    },
+    {
+      "type": "number",
+      "label": "Basic AED 6,000, 4 years, 60 unpaid days",
+      "value": 690.41,
+      "prefix": "AED ",
+      "note": "16,800 − 16,109.59 = AED 690.41",
+      "sec": 7,
+      "say": "Four years is one thousand four hundred and sixty days. Take out sixty and you have one thousand four hundred. Your gratuity is sixteen thousand one hundred and nine dirhams, not sixteen thousand eight hundred. That is six hundred and ninety dirhams less."
+    },
+    {
+      "type": "steps",
+      "title": "Check your payslip",
+      "items": [
+        "Ask how many unpaid days were counted",
+        "Under 1 year of service? Days matter more"
+      ],
+      "sec": 5,
+      "say": "Ask HR how many unpaid days they counted. The fewer days you have served, the more every day matters."
+    },
+    {
+      "type": "cta",
+      "text": "Check yours free",
+      "url": "gulfdues.com",
+      "sec": 4,
+      "say": "Check yours free on gulf dues dot com, and subscribe for more U.A.E. rules."
+    }
+  ],
+  "voice": "am_adam"
+}

@@ -1,0 +1,57 @@
+{
+  "slug": "saudi-sick-leave-45-days-6000",
+  "title": "Saudi sick leave pay for 45 days on SAR 6,000 wage: SAR 8,250",
+  "page": "/guides/saudi-sick-leave-rules/",
+  "hook_type": "the-statistic",
+  "hook": "You lose only SAR 750 in 45 sick days in Saudi Arabia on SAR 6,000. Your pay is SAR 8,250, not 9,000. Why?",
+  "embed_after": "| **Total** | **45** | | **8,250** |",
+  "caption": "Saudi sick leave for 45 days on a SAR 6,000 wage 👇\nFree guide: https://gulfdues.com/guides/saudi-sick-leave-rules/\nArticle 117: days 1 to 30 on full wage, days 31 to 90 at 75%. 30 x SAR 200 + 15 x SAR 150 = SAR 8,250. Estimate.\n\n#saudi #saudiarabia #riyadh #jeddah #sickleave #saudilabourlaw #ksajobs #expatlife",
+  "scenes": [
+    {
+      "type": "hook",
+      "text": "SAR 8,250",
+      "sub": "Saudi sick pay: 45 days, SAR 6,000 wage",
+      "sec": 4,
+      "say": "Eight thousand two hundred and fifty riyals. That is your Saudi sick pay for forty-five days on a six thousand wage."
+    },
+    {
+      "type": "steps",
+      "title": "The rule (Article 117)",
+      "items": [
+        "Days 1 to 30: full wage",
+        "Days 31 to 90: 75% of wage",
+        "Days 91 to 120: no pay"
+      ],
+      "sec": 5,
+      "say": "Article one seventeen. Thirty days on full wage, then up to ninety days at seventy-five percent."
+    },
+    {
+      "type": "number",
+      "label": "Wage SAR 6,000, a day is SAR 200",
+      "value": 8250,
+      "prefix": "SAR ",
+      "note": "30 × 200 + 15 × 150",
+      "sec": 6,
+      "say": "Thirty days times two hundred is six thousand. Fifteen days times one hundred and fifty is two thousand two hundred and fifty. Together, eight thousand two hundred and fifty riyals."
+    },
+    {
+      "type": "steps",
+      "title": "The cost of the illness",
+      "items": [
+        "Normal pay: SAR 9,000",
+        "You lose SAR 750"
+      ],
+      "sec": 4,
+      "say": "Normal pay for forty-five days would be nine thousand. So the illness costs you seven hundred and fifty riyals."
+    },
+    {
+      "type": "cta",
+      "text": "Check yours free",
+      "url": "gulfdues.com",
+      "sec": 4,
+      "say": "Check yours free on gulf dues dot com, and subscribe for more Saudi rules."
+    }
+  ],
+  "hook_score": 72,
+  "voice": "am_adam"
+}

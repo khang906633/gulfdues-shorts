@@ -1,0 +1,57 @@
+{
+  "slug": "qatar-overtime-10-hours-3000",
+  "title": "Qatar overtime pay for 10 hours on QAR 3,000 basic: QAR 156.25",
+  "page": "/guides/qatar-overtime-pay-rules/",
+  "hook_type": "the-direct-address",
+  "hook_score": 59,
+  "hook": "You worked 10 extra hours in Qatar on a QAR 3,000 basic. Is your pay QAR 156.25, or less?",
+  "embed_after": "**Normal overtime:** basic wage QAR 3,000, 10 extra hours in the month.",
+  "caption": "Qatar overtime: 10 extra hours on a QAR 3,000 basic 👇\nFree guide and calculator: https://gulfdues.com/guides/qatar-overtime-pay-rules/\nArticle 74: the basic hourly wage plus at least 25%. 3,000 ÷ 30 ÷ 8 = QAR 12.50. 10 × 12.50 × 1.25 = QAR 156.25. Estimate. A 26-day divisor gives a little more.\n\n#qatar #doha #qatarjobs #overtime #overtimepay #qatarlabourlaw #expatlife #dohajobs",
+  "scenes": [
+    {
+      "type": "hook",
+      "text": "QAR 156.25",
+      "sub": "Qatar overtime for 10 hours on QAR 3,000 basic",
+      "sec": 4,
+      "say": "You worked ten extra hours in Qatar on a three thousand basic? Your overtime is one hundred and fifty-six riyals twenty-five."
+    },
+    {
+      "type": "steps",
+      "title": "The rule (Article 74)",
+      "items": [
+        "Paid on basic wage only",
+        "Basic hourly wage plus 25%",
+        "9 pm to 3 am: plus 50%"
+      ],
+      "sec": 6,
+      "say": "Article seventy-four. Overtime is paid on your basic wage only, the hourly wage plus at least twenty-five percent. From nine p.m. to three a.m. it is fifty percent."
+    },
+    {
+      "type": "number",
+      "label": "10 hours, basic QAR 3,000",
+      "value": 156.25,
+      "prefix": "QAR ",
+      "note": "10 × QAR 12.50 × 125%",
+      "sec": 6,
+      "say": "Three thousand divided by thirty, divided by eight, is twelve riyals fifty an hour. Ten hours at one hundred and twenty-five percent is one hundred and fifty-six riyals twenty-five."
+    },
+    {
+      "type": "steps",
+      "title": "Check your payslip",
+      "items": [
+        "Is it worked out on basic?",
+        "Which divisor does it use?"
+      ],
+      "sec": 4,
+      "say": "Check that your payslip uses your basic wage, and which divisor it uses. Thirty or twenty-six days gives a different hourly wage."
+    },
+    {
+      "type": "cta",
+      "text": "Check yours free",
+      "url": "gulfdues.com",
+      "sec": 4,
+      "say": "Check yours free on gulf dues dot com, and subscribe for more Qatar rules."
+    }
+  ],
+  "voice": "am_adam"
+}

@@ -1,0 +1,60 @@
+{
+  "slug": "qatar-sick-30-days",
+  "title": "Qatar sick leave pay for 30 days on QAR 6,000 basic: QAR 4,400",
+  "page": "/guides/sick-leave-in-qatar/",
+  "hook_type": "the-direct-address",
+  "hook": "You are sick 30 days in Qatar on QAR 6,000 basic. How much do you lose before you get paid?",
+  "embed_after": "Total: **QAR 4,400**, against QAR 6,000 for 30 normal days.",
+  "caption": "Sick for 30 days in Qatar on a QAR 6,000 basic? 👇\nFree guide: https://gulfdues.com/guides/sick-leave-in-qatar/\nArticle 82: 2 weeks on full pay, then 4 weeks on half pay. 14 × QAR 200 + 16 × QAR 100 = QAR 4,400, so you lose QAR 1,600. On the basic wage, as many employers pay it. Estimate, check your contract.\n\n#qatar #doha #sickleave #qatarjobs #qatarlabourlaw #expatlife #dohajobs #workerrights",
+  "scenes": [
+    {
+      "type": "hook",
+      "text": "QAR 4,400",
+      "sub": "Qatar pay for 30 sick days on QAR 6,000 basic",
+      "sec": 4,
+      "say": "Four thousand four hundred riyals. That is your Qatar pay for thirty sick days on a six thousand basic."
+    },
+    {
+      "type": "steps",
+      "title": "The rule (Article 82)",
+      "items": [
+        "First 2 weeks: full pay",
+        "Next 4 weeks: half pay",
+        "After that: no pay"
+      ],
+      "sec": 5,
+      "say": "Article eighty-two. Two weeks on full pay, then four weeks on half pay, then no pay."
+    },
+    {
+      "type": "number",
+      "label": "Basic QAR 6,000, 30 sick days",
+      "value": 4400,
+      "prefix": "QAR ",
+      "note": "14 × QAR 200 + 16 × QAR 100",
+      "sec": 5,
+      "say": "One day is two hundred riyals. Fourteen days at full pay is two thousand eight hundred. Sixteen days at half pay is one thousand six hundred."
+    },
+    {
+      "type": "steps",
+      "title": "You lose QAR 1,600",
+      "items": [
+        "30 normal days pay QAR 6,000",
+        "Many employers use basic wage",
+        "Check your contract"
+      ],
+      "sec": 5,
+      "say": "Thirty normal days would pay six thousand, so you lose one thousand six hundred riyals. Many employers pay on basic, so check your contract."
+    },
+    {
+      "type": "cta",
+      "text": "Check yours free",
+      "url": "gulfdues.com",
+      "sec": 4,
+      "say": "Check yours free on gulf dues dot com, and subscribe for more Qatar rules."
+    }
+  ],
+  "hook_score": 86,
+  "voice": "am_adam",
+  "experiment": "E1-look:B",
+  "look": "bright"
+}

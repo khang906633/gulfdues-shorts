@@ -1,0 +1,59 @@
+{
+  "slug": "uae-leave-5-years-unused",
+  "title": "UAE unused leave after 5 years on AED 4,000 basic: AED 20,000",
+  "page": "/guides/how-to-calculate-leave-salary-uae/",
+  "hook_type": "the-statistic",
+  "hook": "You are owed AED 20,000 for 5 years of unused leave on a AED 4,000 basic. Are you sure you get it?",
+  "embed_after": "Some employers pay only the last 2 years",
+  "caption": "5 years in the UAE and never took leave? 👇\nFree guide and calculator: https://gulfdues.com/guides/how-to-calculate-leave-salary-uae/\nArticle 29(9): unused leave is paid on your basic salary when the job ends, regardless of the leave duration. 4,000 ÷ 30 x 150 days = AED 20,000. Estimate.\n\n#uae #dubai #abudhabi #leavesalary #uaejobs #uaelabourlaw #finalsettlement #expatlife #mohre",
+  "scenes": [
+    {
+      "type": "hook",
+      "text": "AED 20,000",
+      "sub": "UAE unused leave: 5 years, AED 4,000 basic",
+      "sec": 4,
+      "say": "Twenty thousand dirhams. That is five years of unused leave in the U.A.E. on a four thousand basic."
+    },
+    {
+      "type": "steps",
+      "title": "The rule (Article 29)",
+      "items": [
+        "Paid on your basic salary",
+        "Daily wage = basic ÷ 30",
+        "Paid for all unused days"
+      ],
+      "sec": 5,
+      "say": "Article twenty-nine. Unused leave is paid on your basic, one thirtieth a day, for all the days left."
+    },
+    {
+      "type": "number",
+      "label": "Basic AED 4,000, 150 days",
+      "value": 20000,
+      "prefix": "AED ",
+      "note": "4,000 ÷ 30 × 150 days",
+      "sec": 5,
+      "say": "Five years, thirty days a year, is one hundred and fifty days. Four thousand divided by thirty, times one hundred and fifty, is twenty thousand dirhams."
+    },
+    {
+      "type": "steps",
+      "title": "No 2 year cut",
+      "items": [
+        "The law has no 2 year limit",
+        "Paid in your final settlement"
+      ],
+      "sec": 4,
+      "say": "The law has no two year limit. It is paid with your final settlement."
+    },
+    {
+      "type": "cta",
+      "text": "Check yours free",
+      "url": "gulfdues.com",
+      "sec": 4,
+      "say": "Check yours free on gulf dues dot com, and subscribe for more U.A.E. rules."
+    }
+  ],
+  "hook_score": 60,
+  "voice": "am_adam",
+  "experiment": "E1-look:A",
+  "look": "dark"
+}

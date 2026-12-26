@@ -1,0 +1,57 @@
+{
+  "slug": "qatar-leave-28-days-after-5-years",
+  "title": "Qatar annual leave pay after 5 years on QAR 9,000 basic: QAR 8,400",
+  "page": "/guides/annual-leave-in-qatar/",
+  "hook_type": "the-direct-address",
+  "hook": "You work in Qatar 5 years on QAR 9,000 basic. What is your unused leave worth before you leave?",
+  "embed_after": "Leave salary: 300 × 28 = **QAR 8,400**.",
+  "caption": "5 years in Qatar on a QAR 9,000 basic? 👇\nFree guide and calculator: https://gulfdues.com/guides/annual-leave-in-qatar/\nArticle 79: 4 weeks (28 days) a year from 5 years of service. Article 72: paid on the basic wage. 9,000 ÷ 30 x 28 = QAR 8,400. Estimate, your contract may give more.\n\n#qatar #doha #annualleave #leavesalary #qatarjobs #qatarlabourlaw #expatlife #dohajobs",
+  "scenes": [
+    {
+      "type": "hook",
+      "text": "QAR 8,400",
+      "sub": "Qatar leave pay: 28 days, QAR 9,000 basic",
+      "sec": 4,
+      "say": "You work in Qatar five years on nine thousand riyals basic. Your twenty-eight days of leave are worth eight thousand four hundred."
+    },
+    {
+      "type": "steps",
+      "title": "The rule (Articles 79 and 72)",
+      "items": [
+        "5 years or more: 4 weeks",
+        "So 28 days a year",
+        "Paid on your basic wage"
+      ],
+      "sec": 5,
+      "say": "Articles seventy-nine and seventy-two. From five years you get four weeks, twenty-eight days, paid on your basic wage."
+    },
+    {
+      "type": "number",
+      "label": "Basic QAR 9,000, 28 days",
+      "value": 8400,
+      "prefix": "QAR ",
+      "note": "9,000 ÷ 30 = 300 a day × 28",
+      "sec": 5,
+      "say": "Nine thousand divided by thirty is three hundred a day. Times twenty-eight days is eight thousand four hundred riyals."
+    },
+    {
+      "type": "steps",
+      "title": "Leaving with days unused?",
+      "items": [
+        "Unused leave is paid in cash",
+        "Whatever the reason you leave"
+      ],
+      "sec": 4,
+      "say": "If you leave with days unused, they are paid in cash, whatever the reason."
+    },
+    {
+      "type": "cta",
+      "text": "Check yours free",
+      "url": "gulfdues.com",
+      "sec": 4,
+      "say": "Check yours free on gulf dues dot com, and subscribe for more Qatar rules."
+    }
+  ],
+  "hook_score": 77,
+  "voice": "am_adam"
+}

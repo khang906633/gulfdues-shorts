@@ -1,0 +1,56 @@
+{
+  "slug": "uae-notice-pay",
+  "title": "UAE notice pay: told to stop early? Who pays the rest",
+  "page": "/uae-notice-period-calculator/",
+  "hook_type": "the-question",
+  "hook_score": 63,
+  "hook": "Your boss told you to stop after 10 days of notice. Who pays the other 20 days?",
+  "caption": "Told to stop work during your notice? The days not served are paid to you 👇\nFree calculator: https://gulfdues.com/uae-notice-period-calculator/\nArticle 43: notice pay = days not served × last full wage ÷ 30. Estimate, your employer or MOHRE gives the final figure.\n\n#uae #dubai #noticeperiod #uaejobs #uaelabourlaw #abudhabi #sharjah #expatlife #mohre",
+  "scenes": [
+    {
+      "type": "hook",
+      "text": "Told to stop after 10 days?",
+      "sub": "Your notice was 30 days. Who pays the other 20?",
+      "sec": 4,
+      "say": "Your boss told you to stop after ten days of notice. Who pays the other twenty days?"
+    },
+    {
+      "type": "steps",
+      "title": "Notice rules (Article 43)",
+      "items": [
+        "30 to 90 days, in writing",
+        "Full wage during notice",
+        "Not served? The days are paid"
+      ],
+      "sec": 6,
+      "say": "Notice is thirty to ninety days, on your full wage. Days not served must be paid."
+    },
+    {
+      "type": "number",
+      "label": "Wage AED 8,000, 20 days not served",
+      "value": 5333,
+      "prefix": "AED ",
+      "note": "20 × 8,000 ÷ 30, owed to you",
+      "sec": 5,
+      "say": "On eight thousand dirhams, twenty days is about five thousand three hundred and thirty-three dirhams."
+    },
+    {
+      "type": "steps",
+      "title": "Who pays whom",
+      "items": [
+        "Employer stops you early: it pays you",
+        "You resign and leave early: you pay"
+      ],
+      "sec": 5,
+      "say": "Employer stops you early? It pays you. You leave early? You pay."
+    },
+    {
+      "type": "cta",
+      "text": "Check yours free",
+      "url": "gulfdues.com",
+      "sec": 3,
+      "say": "Check yours free on gulf dues dot com."
+    }
+  ],
+  "voice": "am_adam"
+}

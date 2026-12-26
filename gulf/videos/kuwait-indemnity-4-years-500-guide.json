@@ -1,0 +1,58 @@
+{
+  "slug": "kuwait-indemnity-4-years-500-guide",
+  "title": "Kuwait end of service indemnity after 4 years on KWD 500 wage: KWD 1,153.846",
+  "page": "/guides/kuwait-end-of-service-indemnity-explained/",
+  "hook_type": "the-direct-address",
+  "hook_score": 76,
+  "hook": "Your Kuwait employer ends your job after 4 years on KWD 500. You are owed KWD 1,153.846, but why do people lose part of it?",
+  "embed_after": "- 15 days × 4 years: 15 × 19.231 × 4 = **KWD 1,153.846**",
+  "caption": "Kuwait: your employer ends your job after 4 years, wage KWD 500 👇\nFree guide: https://gulfdues.com/guides/kuwait-end-of-service-indemnity-explained/\nArticle 51: 15 days of wage for each of the first 5 years. Day = 500 ÷ 26. 15 x 19.231 x 4 = KWD 1,153.846. Estimate.\n\n#kuwait #kuwaitjobs #kuwaitlabourlaw #endofservice #indemnity #gulfjobs #expatlife #workerrights",
+  "experiment": "E2-angle:A",
+  "look": "dark",
+  "scenes": [
+    {
+      "type": "hook",
+      "text": "KWD 1,153.846",
+      "sub": "Kuwait indemnity after 4 years, KWD 500 wage",
+      "sec": 4,
+      "say": "One thousand one hundred and fifty-three dinars. That is your Kuwait end of service indemnity after four years on a five hundred dinar wage."
+    },
+    {
+      "type": "steps",
+      "title": "The rule (Article 51)",
+      "items": [
+        "15 days of wage for each of the first 5 years",
+        "Day's wage = monthly wage ÷ 26"
+      ],
+      "sec": 6,
+      "say": "Article fifty-one. You earn fifteen days of wage for each of the first five years. One day is your monthly wage divided by twenty-six."
+    },
+    {
+      "type": "number",
+      "label": "Wage KWD 500, 4 years",
+      "value": 1153.846,
+      "prefix": "KWD ",
+      "note": "15 × 19.231 × 4 years",
+      "sec": 6,
+      "say": "Five hundred divided by twenty-six is nineteen dinars and two hundred and thirty-one fils a day. Fifteen days for four years gives one thousand one hundred and fifty-three dinars."
+    },
+    {
+      "type": "steps",
+      "title": "Check your payslip",
+      "items": [
+        "Some employers divide by 30",
+        "That makes your pay smaller"
+      ],
+      "sec": 5,
+      "say": "Some employers divide by thirty, not twenty-six. That makes your indemnity smaller, so ask how yours is worked out."
+    },
+    {
+      "type": "cta",
+      "text": "Check yours free",
+      "url": "gulfdues.com",
+      "sec": 4,
+      "say": "Check yours free on gulf dues dot com, and subscribe for more Kuwait rules."
+    }
+  ],
+  "voice": "am_adam"
+}

@@ -1,0 +1,57 @@
+{
+  "slug": "qatar-gratuity-6-years-8000",
+  "title": "Qatar gratuity after 6 years on QAR 8,000 basic: QAR 33,600",
+  "page": "/guides/final-settlement-in-qatar/",
+  "hook_type": "the-direct-address",
+  "hook": "You work in Qatar 6 years on QAR 8,000 basic. What gratuity do you get before you go?",
+  "embed_after": "Gratuity: 8,000 ÷ 30 × 21 × 6 = QAR 33,600.00.",
+  "caption": "6 years in Qatar on a QAR 8,000 basic? 👇\nFree guide and calculator: https://gulfdues.com/guides/final-settlement-in-qatar/\nArticle 54: at least 3 weeks of your last basic wage for each year, from 1 year of service. 8,000 ÷ 30 x 21 x 6 = QAR 33,600. Resigning does not cut it. Estimate.\n\n#qatar #doha #gratuity #qatarjobs #qatarlabourlaw #endofservice #finalsettlement #expatlife #dohajobs",
+  "scenes": [
+    {
+      "type": "hook",
+      "text": "QAR 33,600",
+      "sub": "Qatar gratuity: 6 years, QAR 8,000 basic",
+      "sec": 4,
+      "say": "You work in Qatar six years on eight thousand riyals basic. Your gratuity is thirty-three thousand six hundred."
+    },
+    {
+      "type": "steps",
+      "title": "The rule (Article 54)",
+      "items": [
+        "From 1 year of service",
+        "At least 3 weeks a year",
+        "On your last basic wage"
+      ],
+      "sec": 5,
+      "say": "Article fifty-four. At least three weeks of your last basic wage for each year, from one year of service."
+    },
+    {
+      "type": "number",
+      "label": "Basic QAR 8,000, 6 years",
+      "value": 33600,
+      "prefix": "QAR ",
+      "note": "8,000 ÷ 30 × 21 days × 6 years",
+      "sec": 5,
+      "say": "Eight thousand divided by thirty, times twenty-one days, times six years: thirty-three thousand six hundred riyals."
+    },
+    {
+      "type": "steps",
+      "title": "Resigning? You keep it",
+      "items": [
+        "No cut for resigning",
+        "Due by the next working day"
+      ],
+      "sec": 4,
+      "say": "Resigning does not cut it. The settlement is due by the end of the next working day."
+    },
+    {
+      "type": "cta",
+      "text": "Check yours free",
+      "url": "gulfdues.com",
+      "sec": 4,
+      "say": "Check yours free on gulf dues dot com, and subscribe for more Qatar rules."
+    }
+  ],
+  "hook_score": 77,
+  "voice": "am_adam"
+}

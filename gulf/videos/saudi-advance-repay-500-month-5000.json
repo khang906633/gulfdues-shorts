@@ -1,0 +1,58 @@
+{
+  "slug": "saudi-advance-repay-500-month-5000",
+  "title": "Saudi salary advance of SAR 3,000 on SAR 5,000 wage: SAR 500 a month limit",
+  "page": "/guides/salary-deductions-saudi/",
+  "hook_type": "the-direct-address",
+  "hook_score": 61,
+  "hook": "Your Saudi employer gave you SAR 3,000 and takes it back. The most it can take is SAR 500 a month, but do you know why?",
+  "embed_after": "- The most it can take each month without your written consent: 10% x 5,000 = **SAR 500**",
+  "caption": "Saudi: your employer gave you an advance of SAR 3,000, wage SAR 5,000 👇\nFree guide: https://gulfdues.com/guides/salary-deductions-saudi/\nArticle 92(1): without your written consent, an employer loan can be taken at 10% of your wage a month. 10% x 5,000 = SAR 500, so 3,000 takes 6 months. Estimate.\n\n#saudiarabia #ksa #riyadh #jeddah #saudijobs #salarydeduction #saudilabourlaw #expatlife",
+  "experiment": "E2-angle:A",
+  "look": "dark",
+  "scenes": [
+    {
+      "type": "hook",
+      "text": "SAR 500",
+      "sub": "Saudi advance: most it can take each month",
+      "sec": 4,
+      "say": "Five hundred riyals. That is the most a Saudi employer can take each month for a salary advance, on a five thousand riyal wage."
+    },
+    {
+      "type": "steps",
+      "title": "The rule (Article 92)",
+      "items": [
+        "Employer loan or advance: 10% of wage a month",
+        "On your actual wage, basic plus allowances"
+      ],
+      "sec": 6,
+      "say": "Article ninety-two. Without your written consent, an employer can take ten percent of your wage a month for a loan or advance. It is worked out on your actual wage."
+    },
+    {
+      "type": "number",
+      "label": "Wage SAR 5,000, advance SAR 3,000",
+      "value": 500,
+      "prefix": "SAR ",
+      "note": "10% × 5,000 a month, 6 months",
+      "sec": 6,
+      "say": "Ten percent of five thousand is five hundred riyals. A three thousand riyal advance then takes six months to repay."
+    },
+    {
+      "type": "steps",
+      "title": "Know your limit",
+      "items": [
+        "Only more if you agree in writing",
+        "All deductions together: at most 50% of wage"
+      ],
+      "sec": 5,
+      "say": "Take more only if you agree in writing. All deductions together can never pass fifty percent of your wage."
+    },
+    {
+      "type": "cta",
+      "text": "Check yours free",
+      "url": "gulfdues.com",
+      "sec": 4,
+      "say": "Check yours free on gulf dues dot com, and subscribe for more Saudi rules."
+    }
+  ],
+  "voice": "am_adam"
+}

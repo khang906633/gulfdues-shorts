@@ -1,0 +1,58 @@
+{
+  "slug": "uae-unfair-dismissal-3-months",
+  "title": "UAE unfair dismissal after a MOHRE complaint: up to 3 months",
+  "page": "/guides/uae-resignation-vs-termination/",
+  "hook_type": "the-direct-address",
+  "hook_score": 71,
+  "hook": "You lost your UAE job over a MOHRE complaint? Up to 3 months more. How?",
+  "caption": "Fired in the UAE because you complained to MOHRE? The law protects you 👇\nYour rights: https://gulfdues.com/guides/uae-resignation-vs-termination/\nArticle 47: a dismissal for a serious complaint to MOHRE or a valid lawsuit is unlawful, and a court can award up to 3 months of your last wage, on top of notice pay and gratuity. Estimate of your rights, not legal advice.\n\n#uae #dubai #abudhabi #mohre #unfairdismissal #uaejobs #uaelabourlaw #expatlife #gratuity",
+  "scenes": [
+    {
+      "type": "hook",
+      "text": "Up to 3 months",
+      "sub": "Of wage, if you were fired for a MOHRE complaint",
+      "sec": 4,
+      "say": "You lost your U.A.E. job over a ministry complaint? Up to three months more. How?"
+    },
+    {
+      "type": "steps",
+      "title": "Article 47",
+      "items": [
+        "Fired for a serious MOHRE complaint",
+        "Or for a valid lawsuit",
+        "Court: up to 3 months of wage"
+      ],
+      "sec": 6,
+      "say": "Article forty-seven: firing you for a serious complaint or a valid lawsuit is unlawful. A court can award up to three months of wage."
+    },
+    {
+      "type": "steps",
+      "title": "On top of",
+      "items": [
+        "Your notice pay",
+        "Your gratuity"
+      ],
+      "sec": 4,
+      "say": "On top of your notice pay and gratuity."
+    },
+    {
+      "type": "steps",
+      "title": "Do this",
+      "items": [
+        "Ask for the dismissal in writing",
+        "Check the reason against Article 44",
+        "Complain to MOHRE in time"
+      ],
+      "sec": 5,
+      "say": "Ask for the reason in writing, and complain in time."
+    },
+    {
+      "type": "cta",
+      "text": "Check yours free",
+      "url": "gulfdues.com",
+      "sec": 4,
+      "say": "Check yours free on gulf dues dot com, and subscribe for more U.A.E. rules."
+    }
+  ],
+  "voice": "am_adam"
+}

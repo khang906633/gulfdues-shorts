@@ -1,0 +1,1 @@
+Render test of the Shorts robot (shorts-daily.yml): change this line to render the next Short on GitHub without uploading. 2026-11-29 first test.

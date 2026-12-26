@@ -1,0 +1,57 @@
+{
+  "slug": "uae-probation-notice-14-days",
+  "title": "UAE probation notice: 14 days. Skip it and owe AED 1,866.67",
+  "page": "/guides/probation-period-uae/",
+  "hook_type": "the-deadline",
+  "hook_score": 61,
+  "hook": "You have 14 days on probation, or you pay AED 1,866.67. Do you know why?",
+  "embed_after": "- You leave the UAE with no notice: 4,000 ÷ 30 × 14 = **AED 1,866.67**.",
+  "caption": "UAE probation: leaving the country needs 14 days of written notice 👇\nFree guide: https://gulfdues.com/guides/probation-period-uae/\nArticle 9: if you give no notice, you pay the wage for the missing days. Wage AED 4,000: 4,000 ÷ 30 × 14 = AED 1,866.67. Moving to another UAE employer needs 1 month of notice. Estimate, MOHRE gives the final answer.\n\n#uae #dubai #probation #probationperiod #noticeperiod #uaejobs #uaelabourlaw #abudhabi #expatlife #mohre",
+  "scenes": [
+    {
+      "type": "hook",
+      "text": "14 days",
+      "sub": "UAE probation: notice to leave the country, or you pay",
+      "sec": 4,
+      "say": "Fourteen days. That is the written notice you owe in the U.A.E. if you leave the country during probation."
+    },
+    {
+      "type": "steps",
+      "title": "The rule (Article 9)",
+      "items": [
+        "Employer ends probation: 14 days",
+        "You leave the UAE: 14 days",
+        "You join a UAE employer: 1 month"
+      ],
+      "sec": 6,
+      "say": "Article nine. Your employer gives fourteen days. You give fourteen days to leave the country, or one month to join another U.A.E. employer."
+    },
+    {
+      "type": "number",
+      "label": "Wage AED 4,000, no notice given",
+      "value": 1866.67,
+      "prefix": "AED ",
+      "note": "4,000 ÷ 30 × 14 days",
+      "sec": 6,
+      "say": "Skip the notice on a four thousand wage, and you owe the wage for the days missing. Four thousand divided by thirty, times fourteen, is one thousand eight hundred and sixty-six dirhams sixty-seven fils."
+    },
+    {
+      "type": "steps",
+      "title": "Protect yourself",
+      "items": [
+        "Give notice in writing",
+        "Keep proof your employer got it"
+      ],
+      "sec": 4,
+      "say": "Give your notice in writing, and keep proof that your employer received it."
+    },
+    {
+      "type": "cta",
+      "text": "Check yours free",
+      "url": "gulfdues.com",
+      "sec": 4,
+      "say": "Check yours free on gulf dues dot com, and subscribe for more U.A.E. rules."
+    }
+  ],
+  "voice": "am_adam"
+}

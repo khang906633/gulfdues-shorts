@@ -1,0 +1,59 @@
+{
+  "slug": "uae-maternity-pay-60-days-6000",
+  "title": "UAE maternity leave pay on AED 6,000 wage: AED 10,500 for 60 days",
+  "page": "/guides/maternity-leave-uae/",
+  "hook_type": "the-statistic",
+  "hook": "You get AED 10,500 for 60 days of maternity leave in the UAE on a AED 6,000 wage. Is your payslip the same?",
+  "embed_after": "- Total for 60 days: **AED 10,500**",
+  "caption": "UAE maternity leave pay on a AED 6,000 wage 👇\nFree guide: https://gulfdues.com/guides/maternity-leave-uae/\nArticle 30: 60 days, 45 on full pay and 15 on half pay. 45 x AED 200 + 15 x AED 100 = AED 10,500. Estimate.\n\n#uae #dubai #abudhabi #maternityleave #uaejobs #uaelabourlaw #workingmoms #expatlife",
+  "scenes": [
+    {
+      "type": "hook",
+      "text": "AED 10,500",
+      "sub": "UAE maternity leave pay: 60 days, AED 6,000 wage",
+      "sec": 4,
+      "say": "You get ten thousand five hundred dirhams for sixty days of maternity leave on a six thousand wage."
+    },
+    {
+      "type": "steps",
+      "title": "The rule (Article 30)",
+      "items": [
+        "60 days in total",
+        "First 45 days: full pay",
+        "Last 15 days: half pay"
+      ],
+      "sec": 5,
+      "say": "Article thirty. Sixty days in total. Forty-five days on full pay, then fifteen days on half pay."
+    },
+    {
+      "type": "number",
+      "label": "Wage AED 6,000, a day is AED 200",
+      "value": 10500,
+      "prefix": "AED ",
+      "note": "45 × 200 + 15 × 100",
+      "sec": 6,
+      "say": "Forty-five days times two hundred dirhams is nine thousand. Fifteen days times one hundred is fifteen hundred. Together, ten thousand five hundred dirhams."
+    },
+    {
+      "type": "steps",
+      "title": "Which wage?",
+      "items": [
+        "Full wage, not basic only",
+        "Day = monthly wage ÷ 30"
+      ],
+      "sec": 4,
+      "say": "The law says full wage, not basic only. We count a day as the monthly wage divided by thirty."
+    },
+    {
+      "type": "cta",
+      "text": "Check yours free",
+      "url": "gulfdues.com",
+      "sec": 4,
+      "say": "Check yours free on gulf dues dot com, and subscribe for more U.A.E. rules."
+    }
+  ],
+  "hook_score": 58,
+  "voice": "am_adam",
+  "experiment": "E1-look:B",
+  "look": "bright"
+}

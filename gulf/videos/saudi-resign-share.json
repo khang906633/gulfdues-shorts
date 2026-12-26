@@ -1,0 +1,59 @@
+{
+  "slug": "saudi-resign-share",
+  "caption": "Resigning in Saudi Arabia? This is how much of your end-of-service award you keep 👇\nFree calculator: gulfdues.com\n\nArticle 85: under 2 years nothing, 2-5 years one third, 5-10 years two thirds, 10+ years all of it. Estimate, your employer or the ministry gives the final figure.\n\n#saudiarabia #ksa #riyadh #jeddah #saudijobs #endofservice #eosb #expatlife #iqama #dammam",
+  "scenes": [
+    {
+      "type": "hook",
+      "text": "Resigning in Saudi Arabia?",
+      "sub": "Don't lose your end-of-service award by a few weeks",
+      "sec": 3,
+      "say": "Resigning in Saudi Arabia? Do not lose your end of service award by a few weeks."
+    },
+    {
+      "type": "steps",
+      "title": "If you resign (Article 85)",
+      "items": [
+        "Under 2 years: nothing",
+        "2 to 5 years: one third",
+        "5 to 10 years: two thirds",
+        "10 years or more: all of it"
+      ],
+      "sec": 6,
+      "say": "If you resign: under two years, nothing. Two to five years, one third. Five to ten years, two thirds. Ten years or more, all of it."
+    },
+    {
+      "type": "chart",
+      "title": "Wage SAR 6,000, what you keep",
+      "bars": [
+        [
+          "1 year",
+          0
+        ],
+        [
+          "4 years",
+          4000
+        ],
+        [
+          "7 years",
+          18000
+        ],
+        [
+          "10 years",
+          45000
+        ]
+      ],
+      "unit": "SAR",
+      "sec": 5,
+      "say": "On a six thousand riyal wage, four years keeps four thousand. Seven years, eighteen thousand. Ten years, forty-five thousand."
+    },
+    {
+      "type": "cta",
+      "text": "Work out your own award, free",
+      "url": "gulfdues.com",
+      "sec": 3,
+      "say": "Work out your own award free, on gulf dues dot com."
+    }
+  ],
+  "voice": "am_adam",
+  "title": "Saudi end of service on resignation: 1/3, 2/3 or all of it"
+}

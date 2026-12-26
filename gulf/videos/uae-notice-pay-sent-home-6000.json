@@ -1,0 +1,59 @@
+{
+  "slug": "uae-notice-pay-sent-home-6000",
+  "title": "UAE notice pay if your employer ends your job today: AED 6,000",
+  "page": "/guides/uae-notice-period-rules/",
+  "hook_type": "the-direct-address",
+  "hook_score": 70,
+  "hook": "Your boss ends your job today? You are owed AED 6,000. Why do people lose it?",
+  "embed_after": "- The employer owes you: 200 × 30 = **AED 6,000**",
+  "caption": "UAE: your employer sends you home today, notice 30 days, wage AED 6,000 👇\nFree guide and calculator: https://gulfdues.com/guides/uae-notice-period-rules/\nArticle 43: the side that does not keep the notice pays the other side the wage for the days not served. 6,000 ÷ 30 × 30 days = AED 6,000. Estimate, your final figure comes from your employer or MOHRE.\n\n#uae #dubai #noticeperiod #noticepay #uaejobs #uaelabourlaw #abudhabi #expatlife #mohre #termination",
+  "scenes": [
+    {
+      "type": "hook",
+      "text": "AED 6,000",
+      "sub": "UAE notice pay if your employer sends you home today",
+      "sec": 4,
+      "say": "Six thousand dirhams. That is what your U.A.E. employer owes you if you are sent home today on a six thousand wage."
+    },
+    {
+      "type": "steps",
+      "title": "The rule (Article 43)",
+      "items": [
+        "Notice is 30 to 90 days, in writing",
+        "You get your full wage for the notice",
+        "The side that skips it pays the days"
+      ],
+      "sec": 6,
+      "say": "Article forty-three. Notice is thirty to ninety days, in writing. You get your full wage for the notice. The side that skips it pays the other side for those days."
+    },
+    {
+      "type": "number",
+      "label": "Wage AED 6,000, 30 days not served",
+      "value": 6000,
+      "prefix": "AED ",
+      "note": "6,000 ÷ 30 = AED 200 a day × 30 days",
+      "sec": 6,
+      "say": "Six thousand divided by thirty is two hundred dirhams a day. Thirty days not served is six thousand dirhams."
+    },
+    {
+      "type": "steps",
+      "title": "Get it in your final pay",
+      "items": [
+        "Notice pay is part of the settlement",
+        "Due within 14 days of the end"
+      ],
+      "sec": 4,
+      "say": "Notice pay is part of your final settlement, due within fourteen days of the end of the contract."
+    },
+    {
+      "type": "cta",
+      "text": "Check yours free",
+      "url": "gulfdues.com",
+      "sec": 4,
+      "say": "Check yours free on gulf dues dot com, and subscribe for more U.A.E. rules."
+    }
+  ],
+  "voice": "am_adam",
+  "experiment": "E1-look:B",
+  "look": "bright"
+}

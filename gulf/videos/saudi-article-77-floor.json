@@ -1,0 +1,63 @@
+{
+  "slug": "saudi-article-77-floor",
+  "title": "Saudi Article 77 compensation: never below 2 months, SAR 14,000",
+  "page": "/saudi-final-settlement-calculator/",
+  "hook_type": "the-impossible",
+  "hook_score": 73,
+  "hook": "You worked only 3 years, yet your Saudi compensation can never be below SAR 14,000. How?",
+  "caption": "Fired in Saudi Arabia without a valid reason? There is a floor 👇\nFree calculator: https://gulfdues.com/saudi-final-settlement-calculator/\nArticle 77, open contract: 15 days of wage a year, never less than 2 months of wage. SAR 7,000 and 3 years: 10,500 is under the floor, so SAR 14,000. Estimate, your employer, HRSD or a labour court gives the final figure.\n\n#saudiarabia #ksa #riyadh #jeddah #saudijobs #finalsettlement #article77 #saudilabourlaw #expatlife",
+  "scenes": [
+    {
+      "type": "hook",
+      "text": "Only 3 years in Saudi Arabia?",
+      "sub": "Fired without a valid reason: SAR 14,000",
+      "sec": 4,
+      "say": "You worked only three years, yet your Saudi compensation can never be below fourteen thousand riyals. How?"
+    },
+    {
+      "type": "steps",
+      "title": "Article 77, open contract",
+      "items": [
+        "15 days' wage a year",
+        "Never less than 2 months' wage"
+      ],
+      "sec": 5,
+      "say": "Article seventy-seven: fifteen days of wage for each year, but never less than two months of wage."
+    },
+    {
+      "type": "chart",
+      "title": "Actual wage SAR 7,000, 3 years",
+      "bars": [
+        [
+          "45 days",
+          10500
+        ],
+        [
+          "2 months",
+          14000
+        ]
+      ],
+      "unit": "SAR",
+      "sec": 6,
+      "say": "On seven thousand riyals, three years give forty-five days, ten thousand five hundred. The two month floor makes it fourteen thousand riyals. An estimate."
+    },
+    {
+      "type": "steps",
+      "title": "When does the floor apply?",
+      "items": [
+        "Under 4 years: 2 months",
+        "From 4 years: 15 days a year"
+      ],
+      "sec": 5,
+      "say": "Under four years, the two month floor applies. From four years, fifteen days a year passes it."
+    },
+    {
+      "type": "cta",
+      "text": "Check yours free",
+      "url": "gulfdues.com",
+      "sec": 3,
+      "say": "Check yours free on gulf dues dot com."
+    }
+  ],
+  "voice": "am_adam"
+}

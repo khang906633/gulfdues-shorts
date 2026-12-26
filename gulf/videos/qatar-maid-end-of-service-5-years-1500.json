@@ -1,0 +1,57 @@
+{
+  "slug": "qatar-maid-end-of-service-5-years-1500",
+  "title": "Qatar maid end of service after 5 years on QAR 1,500: QAR 5,250",
+  "page": "/guides/domestic-worker-end-of-service-gulf/",
+  "hook_type": "the-direct-address",
+  "hook": "You owe your maid at least QAR 5,250 after 5 years in Qatar on QAR 1,500 a month. Check it before she leaves.",
+  "embed_after": "| Wage 1,500 a month, 5 years | Not stated in the text we read | QAR 5,250 |",
+  "caption": "Domestic worker in Qatar for 5 years on QAR 1,500 a month? 👇\nFree guide: https://gulfdues.com/guides/domestic-worker-end-of-service-gulf/\nLaw No. 15 of 2017: at least 3 weeks of wage for each year of service. 1,500 ÷ 30 x 21 x 5 = QAR 5,250. Estimate.\n\n#qatar #doha #domesticworker #maid #endofservice #qatarlabourlaw #gratuity #dohajobs #expatlife",
+  "scenes": [
+    {
+      "type": "hook",
+      "text": "QAR 5,250",
+      "sub": "Qatar domestic worker end of service: 5 years, QAR 1,500 wage",
+      "sec": 4,
+      "say": "You owe your maid at least five thousand two hundred and fifty riyals after five years in Qatar on fifteen hundred a month."
+    },
+    {
+      "type": "steps",
+      "title": "The rule (Law No. 15 of 2017)",
+      "items": [
+        "From 1 year of service",
+        "At least 3 weeks of wage a year",
+        "A part year counts in proportion"
+      ],
+      "sec": 5,
+      "say": "Law fifteen of twenty seventeen. At least three weeks of wage for each year of service, from one year."
+    },
+    {
+      "type": "number",
+      "label": "Wage QAR 1,500, 5 years",
+      "value": 5250,
+      "prefix": "QAR ",
+      "note": "1,500 ÷ 30 × 21 days × 5 years",
+      "sec": 6,
+      "say": "Fifteen hundred divided by thirty is fifty a day. Times twenty-one days is one thousand and fifty a year. Times five years is five thousand two hundred and fifty riyals."
+    },
+    {
+      "type": "steps",
+      "title": "Good to know",
+      "items": [
+        "This is the lowest amount",
+        "A higher figure can be agreed"
+      ],
+      "sec": 4,
+      "say": "This is the lowest the law allows. Both sides can agree on more."
+    },
+    {
+      "type": "cta",
+      "text": "Check yours free",
+      "url": "gulfdues.com",
+      "sec": 4,
+      "say": "Check yours free on gulf dues dot com, and subscribe for more Qatar rules."
+    }
+  ],
+  "hook_score": 63,
+  "voice": "am_adam"
+}

@@ -1,0 +1,157 @@
+# GulfDues Shorts: render + upload (moved here from the private site repo on 26 Dec 2026, owner OK 25 Dec: a public repo
+# gets free GitHub Actions minutes). Up to 3 Shorts a day. Each run takes the next Short in gulf/videos/TRACKER.csv
+# that has no YouTube link, renders it (gulf/tools/make_video.js: headless Chromium + ffmpeg + Kokoro voice), uploads
+# it to the GulfDues channel (gulf/tools/youtube.cjs, OAuth refresh token kept as a GitHub secret, never a password)
+# and writes the link back into TRACKER.csv.
+# New Shorts arrive from the private repo's daily sync (gulf/videos/*.json + new TRACKER rows); the private repo also
+# embeds PUBLIC Shorts on gulfdues.com pages, reading TRACKER.csv from here.
+# SAFETY: runs only on schedule, by hand, or on a push to main. Never on pull requests, so no outside code ever runs
+# with the secrets. Actions are pinned to full commit SHAs.
+# Control Room (control.rmkdevelopers.com): shorts_upload ON HOLD -> no scheduled upload; skipped slugs are passed
+# over. Flags unreadable -> held (fails closed).
+name: Shorts
+on:
+  schedule:
+    - cron: '0 9 * * *'    # 14:00 PKT
+    - cron: '0 13 * * *'   # 18:00 PKT
+    - cron: '0 17 * * *'   # 22:00 PKT
+    # backups (GitHub sometimes skips a schedule): they upload only if today's count is behind the slots passed
+    - cron: '41 10 * * *'
+    - cron: '41 14 * * *'
+    - cron: '41 18 * * *'
+  push:   # RENDER TEST only (no upload): change gulf/videos/render-test.txt -> the video is kept as an artifact
+    branches: [main]
+    paths: ['gulf/videos/render-test.txt']
+  workflow_dispatch:
+    inputs:
+      slug:
+        description: 'one Short (empty = the next one)'
+        required: false
+        default: ''
+      privacy:
+        description: 'public / unlisted / private'
+        required: false
+        default: 'public'
+permissions:
+  contents: write   # writes the YouTube link into TRACKER.csv
+  id-token: write   # Control Room flags + e-mails sign in with GitHub's own token (no key stored)
+concurrency:
+  group: shorts
+  cancel-in-progress: false
+jobs:
+  short:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
+      - uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020 # v4
+        with:
+          node-version: 20
+      - name: Control Room flags (on hold / skipped)
+        id: flags
+        if: github.event_name != 'push'
+        run: |
+          P=$(node tools/control_flags.cjs paused); S=$(node tools/control_flags.cjs skipped)
+          echo "On hold: ${P:-nothing}. Skipped Shorts: ${S:-none}."
+          has() { [ "$P" = ALL ] || [[ " $P " == *" $1 "* ]]; }
+          if has shorts_upload; then echo "shorts_upload=1" >> "$GITHUB_OUTPUT"; fi
+          echo "skip=$S" >> "$GITHUB_OUTPUT"
+      - name: Retention loop - views / viewed / avg % into TRACKER.csv
+        if: github.event_name != 'push'
+        continue-on-error: true   # an API hiccup never stops today's upload
+        env:
+          YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
+          YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
+          YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
+        run: |
+          [ -n "$YT_REFRESH_TOKEN" ] || { echo "no token yet"; exit 0; }
+          node gulf/tools/youtube.cjs stats
+          git diff --quiet -- gulf/videos/TRACKER.csv && { echo "no new numbers"; exit 0; }
+          git config user.name "shorts bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add gulf/videos/TRACKER.csv
+          git commit -q -m "Shorts retention numbers (YouTube Analytics)"
+          PUSHED=0
+          for i in 1 2 3; do git pull --rebase --autostash -q origin main && git push -q origin HEAD:main && PUSHED=1 && break; sleep 5; done
+          [ "$PUSHED" = 1 ] || exit 1
+      - name: Which Short
+        id: pick
+        env:
+          HAS_TOKEN: ${{ secrets.YT_REFRESH_TOKEN != '' }}
+          CONTROL_SKIP: ${{ steps.flags.outputs.skip }}
+        run: |
+          if [ "${{ steps.flags.outputs.shorts_upload }}" = "1" ] && [ "${{ github.event_name }}" = "schedule" ]; then echo "skip=1" >> "$GITHUB_OUTPUT"; echo "held=1" >> "$GITHUB_OUTPUT"; echo "Daily upload ON HOLD (Control Room) - nothing uploaded"; exit 0; fi
+          if [ "$HAS_TOKEN" != "true" ] && [ "${{ github.event_name }}" = "schedule" ]; then echo "skip=1" >> "$GITHUB_OUTPUT"; echo "No YouTube secrets yet - skipped"; exit 0; fi
+          # up to 3 a day: a scheduled (or backup) run uploads only if today's uploads (UTC day) are fewer than the slots passed
+          if [ "${{ github.event_name }}" = "schedule" ] && node -e "const n=new Date(),d=n.toISOString().slice(0,10),h=n.getUTCHours();const due=(h>=9)+(h>=13)+(h>=17);const t=require('fs').readFileSync('gulf/videos/TRACKER.csv','utf8');const c=t.split('\n').filter(l=>l.includes(','+d+',')&&/shorts\/[\w-]{11}/.test(l)).length;console.log('uploaded today '+c+', slots passed '+due);process.exit(c>=due?0:1)"; then echo "skip=1" >> "$GITHUB_OUTPUT"; echo "Today's Shorts are up to date - nothing to do"; exit 0; fi
+          S="${{ github.event.inputs.slug }}"
+          [ -n "$S" ] || S=$(node gulf/tools/youtube.cjs next)
+          echo "slug=$S" >> "$GITHUB_OUTPUT"
+          echo "Short: ${S:-none waiting}"
+      - name: On hold -> tell the owner
+        if: steps.pick.outputs.held == '1'
+        run: |
+          T=$(curl -s -H "Authorization: bearer $ACTIONS_ID_TOKEN_REQUEST_TOKEN" "$ACTIONS_ID_TOKEN_REQUEST_URL&audience=rmk-report-inbox" | python3 -c 'import sys,json;print(json.load(sys.stdin)["value"])')
+          curl -s -X POST https://rmk-report-inbox.rmk-developers.workers.dev/v1/notify/publish -H "Authorization: Bearer $T" -H 'Content-Type: application/json' \
+            -d '{"site":"gulfdues.com","title":"Shorts robot: daily upload is ON HOLD - nothing uploaded today","by":"Shorts robot (automatic)","lines":["The daily upload is paused in the Control Room (or its flags could not be read, which holds it to be safe).","Press Resume at control.rmkdevelopers.com and the next run uploads again."]}'
+      - name: Nothing waiting -> tell the owner
+        if: steps.pick.outputs.slug == '' && steps.pick.outputs.skip != '1'
+        run: |
+          T=$(curl -s -H "Authorization: bearer $ACTIONS_ID_TOKEN_REQUEST_TOKEN" "$ACTIONS_ID_TOKEN_REQUEST_URL&audience=rmk-report-inbox" | python3 -c 'import sys,json;print(json.load(sys.stdin)["value"])')
+          curl -s -X POST https://rmk-report-inbox.rmk-developers.workers.dev/v1/notify/publish -H "Authorization: Bearer $T" -H 'Content-Type: application/json' \
+            -d '{"site":"gulfdues.com","title":"Shorts robot: no Short waiting - nothing uploaded today","by":"Shorts robot (automatic)","lines":["Every Short in gulf/videos/TRACKER.csv already has a YouTube link.","The shorts-producer routine must write new ones."]}'
+      - uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065 # v5
+        if: steps.pick.outputs.slug != ''
+        with:
+          python-version: '3.12'
+      - name: Kokoro voice model (cached)
+        if: steps.pick.outputs.slug != ''
+        uses: actions/cache@0057852bfaa89a56745cba8c7296529d2fc39830 # v4
+        with:
+          path: ~/kokoro
+          key: kokoro-v1.0-int8
+      - name: Install render tools
+        if: steps.pick.outputs.slug != ''
+        run: |
+          mkdir -p ~/kokoro
+          B=https://github.com/thewh1teagle/kokoro-onnx/releases/download/model-files-v1.0
+          [ -s ~/kokoro/kokoro-v1.0.int8.onnx ] || curl -sfL -o ~/kokoro/kokoro-v1.0.int8.onnx $B/kokoro-v1.0.int8.onnx
+          [ -s ~/kokoro/voices-v1.0.bin ] || curl -sfL -o ~/kokoro/voices-v1.0.bin $B/voices-v1.0.bin
+          pip install -q kokoro-onnx soundfile
+          cd gulf/tools && npm ci --silent && npm i --no-save --silent playwright@1.63.0
+          npx playwright install --with-deps chromium
+          sudo apt-get install -y -q fonts-liberation >/dev/null
+      - name: Render
+        if: steps.pick.outputs.slug != ''
+        env:
+          CHROME: auto
+          KOKORO_PY: python3
+          KOKORO_SAY: gulf/tools/say.py
+          KOKORO_MODEL: /home/runner/kokoro/kokoro-v1.0.int8.onnx
+          KOKORO_VOICES: /home/runner/kokoro/voices-v1.0.bin
+        run: node gulf/tools/make_video.js "${{ steps.pick.outputs.slug }}"
+      - name: Keep the video 14 days (to check it by eye)
+        if: steps.pick.outputs.slug != ''
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4
+        with:
+          name: short-${{ steps.pick.outputs.slug }}
+          path: gulf/videos/out/${{ steps.pick.outputs.slug }}.*
+          retention-days: 14
+      - name: Upload to YouTube
+        if: steps.pick.outputs.slug != '' && github.event_name != 'push'
+        env:
+          YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
+          YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
+          YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
+          YT_PRIVACY: ${{ github.event.inputs.privacy || 'public' }}
+        run: node gulf/tools/youtube.cjs upload "${{ steps.pick.outputs.slug }}"
+      - name: Save the link in TRACKER.csv
+        if: steps.pick.outputs.slug != '' && github.event_name != 'push'
+        run: |
+          git config user.name "shorts bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add gulf/videos/TRACKER.csv
+          git commit -q -m "Short uploaded: ${{ steps.pick.outputs.slug }}"
+          PUSHED=0
+          for i in 1 2 3; do git pull --rebase --autostash -q origin main && git push -q origin HEAD:main && PUSHED=1 && break; sleep 5; done
+          [ "$PUSHED" = 1 ] || exit 1

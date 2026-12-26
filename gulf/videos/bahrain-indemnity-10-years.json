@@ -1,0 +1,57 @@
+{
+  "slug": "bahrain-indemnity-10-years",
+  "title": "Bahrain end of service after 10 years on BHD 400 wage: BHD 3,400",
+  "page": "/guides/bahrain-end-of-service-indemnity-explained/",
+  "hook_type": "the-statistic",
+  "hook": "You get BHD 3,400 after 10 years in Bahrain on a BHD 400 wage. Check it before you leave.",
+  "embed_after": "| 10 years | 600 + 7 × 400 | BHD 3,400 |",
+  "caption": "Bahrain end of service after 10 years on a BHD 400 wage 👇\nFree guide and calculator: https://gulfdues.com/guides/bahrain-end-of-service-indemnity-explained/\nArticle 116: half a month of wage for each of the first 3 years, then a month for each year after. 600 + 7 × 400 = BHD 3,400. Estimate.\n\n#bahrain #manama #endofservice #indemnity #bahrainjobs #bahrainlabourlaw #gratuity #expatlife #finalsettlement",
+  "scenes": [
+    {
+      "type": "hook",
+      "text": "BHD 3,400",
+      "sub": "Bahrain end of service after 10 years on BHD 400 wage",
+      "sec": 4,
+      "say": "Three thousand four hundred dinars. That is your Bahrain end of service after ten years on a four hundred dinar wage."
+    },
+    {
+      "type": "steps",
+      "title": "The rule (Article 116)",
+      "items": [
+        "Years 1 to 3: half a month a year",
+        "After that: a month a year",
+        "On basic plus social allowance"
+      ],
+      "sec": 5,
+      "say": "Article one hundred and sixteen. Half a month a year for the first three years, then a month a year."
+    },
+    {
+      "type": "number",
+      "label": "Wage BHD 400, 10 years",
+      "value": 3400,
+      "prefix": "BHD ",
+      "note": "600 + 7 × 400",
+      "sec": 5,
+      "say": "Three years at half a month is six hundred dinars. Seven more years at four hundred is two thousand eight hundred. Together, three thousand four hundred."
+    },
+    {
+      "type": "steps",
+      "title": "Good to know",
+      "items": [
+        "No minimum service in Article 116",
+        "Part years count in proportion"
+      ],
+      "sec": 4,
+      "say": "Article one hundred and sixteen sets no minimum service, and part years count in proportion."
+    },
+    {
+      "type": "cta",
+      "text": "Check yours free",
+      "url": "gulfdues.com",
+      "sec": 4,
+      "say": "Check yours free on gulf dues dot com, and subscribe for more Bahrain rules."
+    }
+  ],
+  "hook_score": 64,
+  "voice": "am_adam"
+}

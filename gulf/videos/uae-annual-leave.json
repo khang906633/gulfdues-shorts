@@ -1,0 +1,67 @@
+{
+  "slug": "uae-annual-leave",
+  "caption": "How much annual leave do you get in the UAE, even before 1 year? 👇\nFree leave calculator: gulfdues.com\n\nArticle 29: 2 days a month from 6 months, 30 days a year after the first year. Unused leave is paid when you leave. Estimate, your employer or MOHRE gives the final figure.\n\n#uae #dubai #annualleave #uaejobs #uaelabourlaw #abudhabi #expatlife #vacation #sharjah #mohre",
+  "scenes": [
+    {
+      "type": "hook",
+      "text": "New job in the UAE?",
+      "sub": "You earn annual leave even before 1 year",
+      "sec": 3,
+      "say": "New job in the U.A.E.? You earn annual leave even before one year."
+    },
+    {
+      "type": "steps",
+      "title": "Annual leave (Article 29)",
+      "items": [
+        "Under 6 months: none yet",
+        "6-12 months: 2 days a month",
+        "After 1 year: 30 days a year"
+      ],
+      "sec": 5,
+      "say": "Under six months, none yet. From six months, two days a month. After one year, thirty days a year."
+    },
+    {
+      "type": "chart",
+      "title": "Leave you have earned",
+      "bars": [
+        [
+          "6 months",
+          12
+        ],
+        [
+          "9 months",
+          18
+        ],
+        [
+          "1 year",
+          30
+        ],
+        [
+          "2 years",
+          60
+        ]
+      ],
+      "unit": "",
+      "sec": 5,
+      "say": "So nine months gives you eighteen days, and two years gives sixty."
+    },
+    {
+      "type": "number",
+      "label": "20 unused days, basic AED 4,500",
+      "value": 3000,
+      "prefix": "AED ",
+      "note": "Paid when you leave the job",
+      "sec": 4,
+      "say": "Twenty unused days on a basic of four thousand five hundred dirhams is three thousand dirhams, paid when you leave."
+    },
+    {
+      "type": "cta",
+      "text": "Check your leave, free",
+      "url": "gulfdues.com",
+      "sec": 3,
+      "say": "Check your leave free, on gulf dues dot com."
+    }
+  ],
+  "voice": "am_adam",
+  "title": "UAE annual leave in your first year: how many days you earn"
+}

@@ -1,0 +1,72 @@
+{
+  "slug": "oman-notice-pay",
+  "title": "Oman notice period: leave 20 days early and owe OMR 400",
+  "page": "/guides/notice-period-in-oman/",
+  "hook_type": "the-direct-address",
+  "hook_score": 73,
+  "hook": "You work in Oman and plan to walk out early? 20 days short can cost you OMR 400. Why?",
+  "caption": "Resigning in Oman? Each day of notice you skip is paid on the gross wage 👇\nThe rules: https://gulfdues.com/guides/notice-period-in-oman/\nArticle 38 (Labour Law 2023): 30 days for monthly paid staff, 15 for others, 7 in probation. Notice not served is paid on the last gross wage. Estimate, your employer or the Ministry of Labour gives the final figure.\n\n#oman #muscat #omanjobs #noticeperiod #resignation #omanlabourlaw #expatlife #salalah",
+  "scenes": [
+    {
+      "type": "hook",
+      "text": "Walking out of your Oman job?",
+      "sub": "20 days short can cost you OMR 400",
+      "sec": 4,
+      "say": "You work in Oman and plan to walk out early? Twenty days short can cost you four hundred rials. Why?"
+    },
+    {
+      "type": "steps",
+      "title": "Notice in Oman (Article 38)",
+      "items": [
+        "Paid monthly: 30 days",
+        "Paid any other way: 15 days",
+        "On probation: 7 days"
+      ],
+      "sec": 5,
+      "say": "Article thirty-eight: thirty days if you are paid monthly, fifteen days for others, seven days on probation."
+    },
+    {
+      "type": "chart",
+      "title": "Gross OMR 600, notice not served",
+      "bars": [
+        [
+          "5 days",
+          100
+        ],
+        [
+          "10 days",
+          200
+        ],
+        [
+          "20 days",
+          400
+        ],
+        [
+          "30 days",
+          600
+        ]
+      ],
+      "unit": "OMR",
+      "sec": 6,
+      "say": "Notice pay is on the gross wage, not basic. On six hundred rials, each day short is twenty rials. Twenty days short is four hundred rials. An estimate."
+    },
+    {
+      "type": "steps",
+      "title": "Before you resign",
+      "items": [
+        "Give notice in writing",
+        "Keep a signed copy"
+      ],
+      "sec": 4,
+      "say": "Give your notice in writing, and keep a signed copy."
+    },
+    {
+      "type": "cta",
+      "text": "Check yours free",
+      "url": "gulfdues.com",
+      "sec": 3,
+      "say": "Check yours free on gulf dues dot com."
+    }
+  ],
+  "voice": "am_adam"
+}

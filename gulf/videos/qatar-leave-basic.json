@@ -1,0 +1,65 @@
+{
+  "slug": "qatar-leave-basic",
+  "title": "Qatar leave salary on basic: QAR 4,200, not 5,600 for 21 days",
+  "page": "/qatar-leave-salary-calculator/",
+  "hook_type": "the-mistake",
+  "hook_score": 58,
+  "hook": "You're making a QAR 1,400 mistake on your Qatar leave cash. Why?",
+  "caption": "Leaving Qatar with unused leave? It is cashed on your basic wage 👇\nFree calculator: https://gulfdues.com/qatar-leave-salary-calculator/\nArticles 72 and 81: unused leave is paid in cash when the contract ends, on the basic wage. Basic QAR 6,000 and 21 days left: QAR 4,200. Estimate, your contract may give more.\n\n#qatar #doha #qatarjobs #annualleave #leavesalary #qatarlabourlaw #expatlife #dohajobs",
+  "scenes": [
+    {
+      "type": "hook",
+      "text": "QAR 4,200",
+      "sub": "21 leave days on a QAR 6,000 basic",
+      "sec": 4,
+      "say": "You're making a fourteen hundred riyal mistake on your Qatar leave cash. Why?"
+    },
+    {
+      "type": "steps",
+      "title": "The rule (Articles 72, 81)",
+      "items": [
+        "Unused leave is paid when you leave",
+        "On the basic wage",
+        "Housing only if your contract says"
+      ],
+      "sec": 6,
+      "say": "Unused leave is paid in cash when the contract ends, on basic. Housing only if your contract says."
+    },
+    {
+      "type": "chart",
+      "title": "21 days, basic 6,000, housing 2,000",
+      "bars": [
+        [
+          "Basic",
+          4200
+        ],
+        [
+          "Full wage",
+          5600
+        ]
+      ],
+      "unit": "QAR",
+      "sec": 6,
+      "say": "Six thousand basic is two hundred a day. Twenty-one days: four thousand two hundred, not five thousand six hundred. An estimate."
+    },
+    {
+      "type": "steps",
+      "title": "How much leave (Article 79)",
+      "items": [
+        "21 days a year",
+        "28 days from 5 years",
+        "Cash only when the contract ends"
+      ],
+      "sec": 5,
+      "say": "Twenty-one days a year, twenty-eight from five years."
+    },
+    {
+      "type": "cta",
+      "text": "Check yours free",
+      "url": "gulfdues.com",
+      "sec": 4,
+      "say": "Check yours free on gulf dues dot com, and subscribe for more Qatar rules."
+    }
+  ],
+  "voice": "am_adam"
+}

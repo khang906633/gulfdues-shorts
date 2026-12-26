@@ -1,0 +1,59 @@
+{
+  "slug": "uae-sick-leave-50-days-6000",
+  "title": "UAE sick leave pay for 50 days on AED 6,000 wage: AED 6,000",
+  "page": "/guides/uae-sick-leave-pay-rules/",
+  "hook_type": "the-direct-address",
+  "embed_after": "Your normal pay for those 50 days would be 50 × 200 = AED 10,000.",
+  "hook": "You are sick 50 days in the UAE on a AED 6,000 wage. You lose AED 4,000 before you are back.",
+  "caption": "Sick for 50 days in the UAE on a AED 6,000 wage? 👇\nFree guide: https://gulfdues.com/guides/uae-sick-leave-pay-rules/\nArticle 31: 15 days full pay, 30 days half pay, then unpaid. 15 x AED 200 + 30 x AED 100 = AED 6,000, against AED 10,000 normal pay. Estimate.\n\n#uae #dubai #abudhabi #sickleave #uaejobs #uaelabourlaw #expatlife #workerrights",
+  "scenes": [
+    {
+      "type": "hook",
+      "text": "AED 6,000",
+      "sub": "UAE sick leave pay: 50 days, AED 6,000 wage",
+      "sec": 4,
+      "say": "You get six thousand dirhams for fifty sick days in the U.A.E. on a six thousand wage. Normal pay would be ten thousand."
+    },
+    {
+      "type": "steps",
+      "title": "The rule (Article 31)",
+      "items": [
+        "Days 1 to 15: full pay",
+        "Days 16 to 45: half pay",
+        "Days 46 to 90: unpaid"
+      ],
+      "sec": 6,
+      "say": "Article thirty-one. The first fifteen days are on full pay, the next thirty on half pay, then the rest are unpaid."
+    },
+    {
+      "type": "number",
+      "label": "Wage AED 6,000, 50 days",
+      "value": 6000,
+      "prefix": "AED ",
+      "note": "15 × 200 + 30 × 100 + 5 × 0",
+      "sec": 6,
+      "say": "A day is two hundred dirhams. Fifteen full days is three thousand. Thirty half days is three thousand more. The last five days pay nothing. Total six thousand dirhams."
+    },
+    {
+      "type": "steps",
+      "title": "Tell your employer",
+      "items": [
+        "Within 3 working days",
+        "Bring a medical report"
+      ],
+      "sec": 4,
+      "say": "Tell your employer within three working days and give a medical report."
+    },
+    {
+      "type": "cta",
+      "text": "Check yours free",
+      "url": "gulfdues.com",
+      "sec": 4,
+      "say": "Check yours free on gulf dues dot com, and subscribe for more U.A.E. rules."
+    }
+  ],
+  "experiment": "E1-look:A",
+  "look": "dark",
+  "hook_score": 68,
+  "voice": "am_adam"
+}

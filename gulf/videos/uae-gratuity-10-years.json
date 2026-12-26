@@ -1,0 +1,57 @@
+{
+  "slug": "uae-gratuity-10-years",
+  "title": "UAE gratuity after 10 years on AED 5,000 basic: AED 42,500",
+  "page": "/guides/uae-gratuity-explained/",
+  "hook_type": "the-statistic",
+  "hook": "You get AED 42,500 after 10 years in the UAE on a AED 5,000 basic. Check it before you leave.",
+  "embed_after": "| 10 years | 255 | 42,500 |",
+  "caption": "UAE gratuity after 10 years on a AED 5,000 basic 👇\nFree guide and calculator: https://gulfdues.com/guides/uae-gratuity-explained/\nArticle 51: 21 days of basic a year for years 1 to 5, then 30 days a year. 105 + 150 = 255 days x AED 166.67 = AED 42,500. Same if you resign. Estimate.\n\n#uae #dubai #abudhabi #gratuity #uaejobs #uaelabourlaw #endofservice #expatlife #finalsettlement",
+  "scenes": [
+    {
+      "type": "hook",
+      "text": "AED 42,500",
+      "sub": "UAE gratuity after 10 years on AED 5,000 basic",
+      "sec": 4,
+      "say": "Forty-two thousand five hundred dirhams. That is your U.A.E. gratuity after ten years on a five thousand basic."
+    },
+    {
+      "type": "steps",
+      "title": "The rule (Article 51)",
+      "items": [
+        "Years 1 to 5: 21 days a year",
+        "After year 5: 30 days a year",
+        "On your basic only"
+      ],
+      "sec": 5,
+      "say": "Article fifty-one. Twenty-one days a year for the first five years, then thirty days a year, on basic only."
+    },
+    {
+      "type": "number",
+      "label": "Basic AED 5,000, 10 years",
+      "value": 42500,
+      "prefix": "AED ",
+      "note": "255 days × AED 166.67",
+      "sec": 5,
+      "say": "Five years at twenty-one is one hundred and five days. Five at thirty is one hundred and fifty. That is two hundred and fifty-five days, times one hundred and sixty-six dirhams sixty-seven."
+    },
+    {
+      "type": "steps",
+      "title": "Resigning?",
+      "items": [
+        "Same gratuity if you resign",
+        "Paid within 14 days"
+      ],
+      "sec": 4,
+      "say": "Resigning does not cut it. Your employer must pay within fourteen days."
+    },
+    {
+      "type": "cta",
+      "text": "Check yours free",
+      "url": "gulfdues.com",
+      "sec": 4,
+      "say": "Check yours free on gulf dues dot com, and subscribe for more U.A.E. rules."
+    }
+  ],
+  "hook_score": 64,
+  "voice": "am_adam"
+}

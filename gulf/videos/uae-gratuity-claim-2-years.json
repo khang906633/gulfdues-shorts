@@ -1,0 +1,58 @@
+{
+  "slug": "uae-gratuity-claim-2-years",
+  "title": "UAE employer not paying gratuity: 14 days, then a 2 year limit",
+  "page": "/guides/uae-employer-not-paying-gratuity/",
+  "hook_type": "the-deadline",
+  "hook_score": 79,
+  "hook": "You have 2 years to claim unpaid UAE gratuity before you lose it. Then what?",
+  "caption": "Gratuity not paid in the UAE? Do not wait 👇\nWhat to do: https://gulfdues.com/guides/uae-employer-not-paying-gratuity/\nArticle 53: all dues within 14 days of the end of the contract. Article 54: complain to MOHRE, which decides claims up to AED 50,000, and no claim is heard after 2 years. Article 55: no court fees up to AED 100,000. Estimate of your rights, not legal advice.\n\n#uae #dubai #abudhabi #gratuity #mohre #finalsettlement #uaejobs #uaelabourlaw #expatlife",
+  "scenes": [
+    {
+      "type": "hook",
+      "text": "2 years",
+      "sub": "To claim unpaid UAE gratuity",
+      "sec": 4,
+      "say": "You have two years to claim unpaid U.A.E. gratuity before you lose it. Then what?"
+    },
+    {
+      "type": "steps",
+      "title": "The dates",
+      "items": [
+        "Paid within 14 days (Article 53)",
+        "Then complain to MOHRE",
+        "No claim after 2 years (Article 54)"
+      ],
+      "sec": 6,
+      "say": "Your employer has fourteen days to pay. Then complain to the ministry. After two years, no claim is heard."
+    },
+    {
+      "type": "steps",
+      "title": "It costs you nothing to start",
+      "items": [
+        "MOHRE decides up to AED 50,000",
+        "No court fees up to AED 100,000"
+      ],
+      "sec": 5,
+      "say": "The ministry decides claims up to fifty thousand dirhams. Court is free up to one hundred thousand."
+    },
+    {
+      "type": "steps",
+      "title": "Before you complain",
+      "items": [
+        "Work out your figure",
+        "Keep contract and payslips",
+        "Ask in writing first"
+      ],
+      "sec": 5,
+      "say": "Keep your contract and payslips."
+    },
+    {
+      "type": "cta",
+      "text": "Check yours free",
+      "url": "gulfdues.com",
+      "sec": 4,
+      "say": "Check yours free on gulf dues dot com, and subscribe for more U.A.E. rules."
+    }
+  ],
+  "voice": "am_adam"
+}

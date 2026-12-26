@@ -1,0 +1,59 @@
+{
+  "slug": "saudi-ramadan-overtime-40-hours",
+  "title": "Saudi Ramadan overtime for 40 hours on SAR 4,050 wage: SAR 925",
+  "page": "/guides/saudi-overtime-pay-rules/",
+  "hook_type": "the-direct-address",
+  "embed_after": "40 × 23.125 = **SAR 925**",
+  "hook": "You work 8 hours a day in Ramadan in Saudi Arabia. You are owed SAR 925 before it ends.",
+  "caption": "Working 8 hours a day in Ramadan in Saudi Arabia? 👇\nFree guide: https://gulfdues.com/guides/saudi-overtime-pay-rules/\nArticle 107 and Article 98: a Muslim worker's Ramadan day is 6 hours, so 2 hours a day over 20 days is 40 overtime hours. Actual wage SAR 4,050, basic SAR 3,000: SAR 23.125 an hour x 40 = SAR 925. Estimate.\n\n#saudiarabia #ksa #ramadan #overtime #saudilabourlaw #riyadh #expatlife #saudijobs",
+  "scenes": [
+    {
+      "type": "hook",
+      "text": "SAR 925",
+      "sub": "Saudi Ramadan overtime: 40 hours owed",
+      "sec": 4,
+      "say": "Nine hundred and twenty-five riyals. That is your Ramadan overtime in Saudi Arabia if you are kept at eight hours a day."
+    },
+    {
+      "type": "steps",
+      "title": "The rule (Articles 98 and 107)",
+      "items": [
+        "Ramadan day for Muslims: 6 hours",
+        "Hours above that are overtime",
+        "Rate: hourly actual wage + 50% of hourly basic"
+      ],
+      "sec": 6,
+      "say": "Article ninety-eight sets six hours a day in Ramadan for Muslim workers. Hours above that are overtime under Article one hundred and seven."
+    },
+    {
+      "type": "number",
+      "label": "Actual 4,050, basic 3,000, 40 hours",
+      "value": 925,
+      "prefix": "SAR ",
+      "note": "40 hours × SAR 23.125",
+      "sec": 6,
+      "say": "Two hours a day for twenty days is forty hours. The rate is twenty-three point one two five riyals an hour, so forty hours is nine hundred and twenty-five riyals."
+    },
+    {
+      "type": "steps",
+      "title": "Keep your own record",
+      "items": [
+        "Dates and hours",
+        "Pay or leave: your choice"
+      ],
+      "sec": 4,
+      "say": "Write down the dates and hours. Time off instead of pay needs your consent."
+    },
+    {
+      "type": "cta",
+      "text": "Check yours free",
+      "url": "gulfdues.com",
+      "sec": 4,
+      "say": "Check yours free on gulf dues dot com, and subscribe for more Saudi rules."
+    }
+  ],
+  "experiment": "E1-look:A",
+  "look": "dark",
+  "hook_score": 64,
+  "voice": "am_adam"
+}

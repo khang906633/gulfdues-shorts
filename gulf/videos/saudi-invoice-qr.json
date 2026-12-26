@@ -1,0 +1,49 @@
+{
+  "slug": "saudi-invoice-qr",
+  "title": "Saudi simplified tax invoice QR code: the 5 fields (ZATCA)",
+  "page": "/vat-invoice-generator/",
+  "hook_type": "the-list",
+  "hook_score": 74,
+  "hook": "You print Saudi receipts? Your QR code must hold these 5 things before you sell. Which?",
+  "caption": "Selling at the counter in Saudi Arabia? Your simplified tax invoice needs a QR code with 5 fields 👇\nFree VAT invoice generator with the QR code: https://gulfdues.com/vat-invoice-generator/\nZATCA phase 1: seller name, VAT number, date and time, total with VAT and VAT total. Estimate of the VAT only, check ZATCA for what your business must show.\n\n#saudiarabia #ksa #zatca #vat #einvoice #riyadh #smallbusiness #invoice #jeddah",
+  "scenes": [
+    {
+      "type": "hook",
+      "text": "You print Saudi receipts?",
+      "sub": "Your QR code must hold these 5 things",
+      "sec": 4,
+      "say": "You print Saudi receipts? Your Q R code must hold these five things before you sell. Which ones?"
+    },
+    {
+      "type": "steps",
+      "title": "The QR code (ZATCA phase 1)",
+      "items": [
+        "Seller name",
+        "VAT number",
+        "Date and time",
+        "Total with VAT",
+        "VAT total"
+      ],
+      "sec": 8,
+      "say": "Seller name. VAT number. Date and time. Total with VAT. And the VAT total."
+    },
+    {
+      "type": "steps",
+      "title": "Simplified tax invoice",
+      "items": [
+        "For customers not VAT registered",
+        "Usually at the counter"
+      ],
+      "sec": 5,
+      "say": "A simplified tax invoice is for customers who are not VAT registered, usually at the counter."
+    },
+    {
+      "type": "cta",
+      "text": "Check yours free",
+      "url": "gulfdues.com",
+      "sec": 3,
+      "say": "Check yours free on gulf dues dot com."
+    }
+  ],
+  "voice": "am_adam"
+}

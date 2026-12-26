@@ -1,0 +1,59 @@
+{
+  "slug": "uae-iloe-claim-basic-8000",
+  "title": "UAE unemployment insurance claim on AED 8,000 basic: AED 14,400",
+  "page": "/guides/unemployment-insurance-uae/",
+  "hook_type": "the-statistic",
+  "hook_score": 73,
+  "hook": "Lose your job in the UAE on AED 8,000 basic and claim AED 14,400, but only within 30 days. Did you join ILOE?",
+  "embed_after": "| AED 8,000 | 4,800 | 10,000 | AED 4,800 | AED 14,400 |",
+  "caption": "Lose your job in the UAE on an AED 8,000 basic? ILOE can pay 👇\nFree guide: https://gulfdues.com/guides/unemployment-insurance-uae/\nCabinet Resolution 97, Articles 9 and 10: 60% of basic for up to 3 months, claim within 30 days. 8,000 x 60% x 3 = AED 14,400. Estimate.\n\n#uae #dubai #abudhabi #iloe #unemploymentinsurance #uaejobs #uaelabourlaw #expatlife #mohre",
+  "experiment": "E1-look:A",
+  "look": "dark",
+  "scenes": [
+    {
+      "type": "hook",
+      "text": "AED 14,400",
+      "sub": "UAE unemployment insurance, AED 8,000 basic, 3 months",
+      "sec": 4,
+      "say": "Fourteen thousand four hundred dirhams. That is what U.A.E. job loss insurance can pay on an eight thousand basic."
+    },
+    {
+      "type": "steps",
+      "title": "The rule (Cabinet Resolution 97)",
+      "items": [
+        "60% of basic a month",
+        "Up to 3 months a claim",
+        "Claim within 30 days"
+      ],
+      "sec": 6,
+      "say": "You get sixty percent of your basic every month, for up to three months. You must claim within thirty days of the end of the job."
+    },
+    {
+      "type": "number",
+      "label": "Basic AED 8,000, 3 months",
+      "value": 14400,
+      "prefix": "AED ",
+      "note": "8,000 × 60% = 4,800 × 3 months",
+      "sec": 6,
+      "say": "Eight thousand times sixty percent is four thousand eight hundred a month. Three months is fourteen thousand four hundred dirhams."
+    },
+    {
+      "type": "steps",
+      "title": "Two conditions",
+      "items": [
+        "Subscribed 12 months in a row",
+        "Job lost for a reason other than resigning"
+      ],
+      "sec": 5,
+      "say": "You must have paid for twelve months in a row, and not have resigned."
+    },
+    {
+      "type": "cta",
+      "text": "Check yours free",
+      "url": "gulfdues.com",
+      "sec": 4,
+      "say": "Check yours free on gulf dues dot com, and subscribe for more U.A.E. rules."
+    }
+  ],
+  "voice": "am_adam"
+}

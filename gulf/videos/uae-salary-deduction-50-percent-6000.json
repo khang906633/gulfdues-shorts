@@ -1,0 +1,59 @@
+{
+  "slug": "uae-salary-deduction-50-percent-6000",
+  "title": "UAE salary deduction limit on AED 6,000 wage: you keep AED 3,000",
+  "page": "/guides/salary-deductions-uae/",
+  "hook_type": "the-statistic",
+  "hook": "You keep at least AED 3,000 of a AED 6,000 wage in the UAE. Your employer can never take more than half.",
+  "embed_after": "So at most **AED 3,000** can be deducted that month, and you keep at least AED 3,000.",
+  "caption": "UAE salary deduction limit on a AED 6,000 wage 👇\nFree guide: https://gulfdues.com/guides/salary-deductions-uae/\nArticle 25(2): all deductions together may not be more than 50% of your wage. 6,000 x 50% = AED 3,000. Estimate.\n\n#uae #dubai #abudhabi #salary #uaejobs #uaelabourlaw #mohre #salarydeduction #expatlife",
+  "scenes": [
+    {
+      "type": "hook",
+      "text": "AED 3,000",
+      "sub": "UAE: the most that can come off a AED 6,000 wage in a month",
+      "sec": 4,
+      "say": "You keep at least three thousand dirhams of a six thousand wage. Your employer can never take more than half."
+    },
+    {
+      "type": "steps",
+      "title": "The rule (Article 25)",
+      "items": [
+        "All deductions together",
+        "Never more than 50% of your wage",
+        "Loans, fines, damage, court debt"
+      ],
+      "sec": 5,
+      "say": "Article twenty-five. All deductions together may not be more than fifty percent of your wage in a month."
+    },
+    {
+      "type": "number",
+      "label": "Wage AED 6,000, a month",
+      "value": 3000,
+      "prefix": "AED ",
+      "note": "6,000 × 50%",
+      "sec": 5,
+      "say": "Six thousand dirhams times fifty percent is three thousand dirhams. That is the most that can come off in one month."
+    },
+    {
+      "type": "steps",
+      "title": "Which wage?",
+      "items": [
+        "Total wage, not basic only",
+        "Basic plus cash allowances"
+      ],
+      "sec": 4,
+      "say": "The limit is worked out on your total wage, not on basic only."
+    },
+    {
+      "type": "cta",
+      "text": "Check yours free",
+      "url": "gulfdues.com",
+      "sec": 4,
+      "say": "Check yours free on gulf dues dot com, and subscribe for more U.A.E. rules."
+    }
+  ],
+  "hook_score": 55,
+  "voice": "am_adam",
+  "experiment": "E1-look:A",
+  "look": "dark"
+}

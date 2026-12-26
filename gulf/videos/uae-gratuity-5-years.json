@@ -1,0 +1,71 @@
+{
+  "slug": "uae-gratuity-5-years",
+  "caption": "Worked 5 years in the UAE? Here is your gratuity on a basic salary of AED 5,000 👇\nFree calculator (no sign-up): gulfdues.com\n\nRule: 21 days of BASIC salary for each of the first 5 years, 30 days after that (UAE Labour Law, Decree-Law 33/2021). Estimate, your employer or MOHRE gives the final figure.\n\n#uae #dubai #gratuity #uaejobs #dubaijobs #abudhabi #uaelabourlaw #expatlife #finalsettlement #sharjah",
+  "scenes": [
+    {
+      "type": "hook",
+      "text": "Worked 5 years in the UAE?",
+      "sub": "How much gratuity do you get when you leave?",
+      "sec": 3,
+      "say": "Worked five years in the U.A.E.? Here is how much gratuity you get when you leave."
+    },
+    {
+      "type": "steps",
+      "title": "The rule (UAE Labour Law)",
+      "items": [
+        "Only your BASIC salary counts",
+        "21 days for each of the first 5 years",
+        "30 days for each year after"
+      ],
+      "sec": 5,
+      "say": "Only your basic salary counts. Twenty-one days for each of the first five years, and thirty days for every year after that."
+    },
+    {
+      "type": "number",
+      "label": "Basic AED 5,000, 5 years",
+      "value": 17500,
+      "prefix": "AED ",
+      "note": "5,000 ÷ 30 × 21 days × 5 years",
+      "sec": 4,
+      "say": "On a basic of five thousand dirhams, five years gives you seventeen thousand five hundred dirhams."
+    },
+    {
+      "type": "chart",
+      "title": "Gratuity grows every year",
+      "bars": [
+        [
+          "1 year",
+          3500
+        ],
+        [
+          "3 years",
+          10500
+        ],
+        [
+          "5 years",
+          17500
+        ],
+        [
+          "8 years",
+          32500
+        ],
+        [
+          "10 years",
+          42500
+        ]
+      ],
+      "unit": "AED",
+      "sec": 5,
+      "say": "And it grows fast after year five. Ten years is forty-two thousand five hundred."
+    },
+    {
+      "type": "cta",
+      "text": "Check your own gratuity, free",
+      "url": "gulfdues.com",
+      "sec": 3,
+      "say": "Check your own gratuity free, on gulf dues dot com."
+    }
+  ],
+  "voice": "am_adam",
+  "title": "UAE gratuity after 5 years on AED 5,000 basic: AED 17,500"
+}

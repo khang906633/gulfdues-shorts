@@ -1,0 +1,57 @@
+{
+  "slug": "kuwait-overtime-10-hours-520",
+  "title": "Kuwait overtime pay for 10 hours on KWD 520 wage: KWD 31.250",
+  "page": "/guides/kuwait-overtime-pay-rules/",
+  "hook_type": "the-statistic",
+  "embed_after": "520 ÷ 208 = KWD 2.500 an hour",
+  "hook": "You get KWD 31.250 for 10 overtime hours in Kuwait on a KWD 520 wage. Check yours before payday.",
+  "caption": "10 overtime hours in Kuwait on a KWD 520 wage? 👇\nFree guide: https://gulfdues.com/guides/kuwait-overtime-pay-rules/\nArticle 66: extra hours on a working day pay the hourly wage plus 25%. KWD 520 ÷ 208 = KWD 2.500 an hour x 1.25 = KWD 3.125 x 10 hours = KWD 31.250. Estimate.\n\n#kuwait #kuwaitjobs #overtime #kuwaitlabourlaw #expatlife #kuwaitcity #workerrights",
+  "scenes": [
+    {
+      "type": "hook",
+      "text": "KWD 31.250",
+      "sub": "Kuwait overtime: 10 hours, KWD 520 wage",
+      "sec": 4,
+      "say": "Thirty-one dinars two hundred and fifty fils. That is what ten overtime hours pay in Kuwait on a five hundred and twenty dinar wage."
+    },
+    {
+      "type": "steps",
+      "title": "The rule (Article 66)",
+      "items": [
+        "Hourly wage = monthly wage ÷ 208",
+        "Working day overtime: hourly wage + 25%",
+        "Regular allowances count as wage"
+      ],
+      "sec": 6,
+      "say": "Article sixty-six pays extra hours on a working day at the hourly wage plus twenty-five percent. The hourly wage is the monthly wage divided by two hundred and eight."
+    },
+    {
+      "type": "hook",
+      "text": "KWD 31.250",
+      "sub": "Wage KWD 520, 10 hours: 10 × KWD 3.125",
+      "sec": 6,
+      "say": "Five hundred and twenty divided by two hundred and eight is two dinars five hundred fils. Times one point two five is three dinars one hundred and twenty-five fils. Times ten hours is thirty-one dinars two hundred and fifty fils."
+    },
+    {
+      "type": "steps",
+      "title": "Rest day and holiday pay more",
+      "items": [
+        "Weekly rest day: at least 150%",
+        "Public holiday: 200%"
+      ],
+      "sec": 4,
+      "say": "Work on your rest day pays at least one hundred and fifty percent, and a public holiday pays double."
+    },
+    {
+      "type": "cta",
+      "text": "Check yours free",
+      "url": "gulfdues.com",
+      "sec": 4,
+      "say": "Check yours free on gulf dues dot com, and subscribe for more Kuwait rules."
+    }
+  ],
+  "experiment": "E1-look:B",
+  "look": "bright",
+  "hook_score": 62,
+  "voice": "am_adam"
+}

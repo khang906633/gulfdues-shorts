@@ -1,0 +1,60 @@
+{
+  "slug": "uae-leave-cash",
+  "title": "UAE unused leave is cashed on basic: AED 2,000, not 3,600",
+  "page": "/uae-leave-salary-calculator/",
+  "hook_type": "the-mistake",
+  "hook_score": 61,
+  "hook": "You count your unused leave cash on full salary? You expect AED 3,600 and get 2,000. Why?",
+  "caption": "Unused leave in the UAE is cashed on your BASIC salary, not your full salary 👇\nFree calculator: https://gulfdues.com/uae-leave-salary-calculator/\nArticle 29: leave you take is paid on your full wage; unused leave cashed when you leave is paid on your basic (29(9)). Estimate, your employer or MOHRE gives the final figure.\n\n#uae #dubai #annualleave #leavesalary #uaejobs #uaelabourlaw #abudhabi #expatlife #mohre",
+  "scenes": [
+    {
+      "type": "hook",
+      "text": "12 unused leave days",
+      "sub": "You expect AED 3,600. You get 2,000. Why?",
+      "sec": 4,
+      "say": "Twelve unused leave days. You expect three thousand six hundred dirhams, and you get two thousand. Why?"
+    },
+    {
+      "type": "steps",
+      "title": "Two leave pays (Article 29)",
+      "items": [
+        "Days you take: full wage",
+        "Unused days, when you leave: basic"
+      ],
+      "sec": 6,
+      "say": "Days you take are paid on full wage. Days cashed when you leave, on basic only."
+    },
+    {
+      "type": "chart",
+      "title": "12 days, full 9,000, basic 5,000",
+      "bars": [
+        [
+          "Full wage",
+          3600
+        ],
+        [
+          "Basic",
+          2000
+        ]
+      ],
+      "unit": "AED",
+      "sec": 6,
+      "say": "Full wage nine thousand, basic five thousand. Twelve days on full wage would be three thousand six hundred. On basic, the law gives two thousand."
+    },
+    {
+      "type": "hook",
+      "text": "Leave cash is on basic only",
+      "sub": "So plan to take your leave",
+      "sec": 3,
+      "say": "So cash for unused leave is on basic only. Plan to take your leave."
+    },
+    {
+      "type": "cta",
+      "text": "Check yours free",
+      "url": "gulfdues.com",
+      "sec": 3,
+      "say": "Check yours free on gulf dues dot com."
+    }
+  ],
+  "voice": "am_adam"
+}

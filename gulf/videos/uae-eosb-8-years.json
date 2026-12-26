@@ -1,0 +1,65 @@
+{
+  "slug": "uae-eosb-8-years",
+  "title": "UAE gratuity after 8 years on AED 6,000 basic: AED 39,000",
+  "page": "/guides/how-to-calculate-eosb-uae/",
+  "hook_type": "the-statistic",
+  "hook_score": 59,
+  "hook": "AED 39,000: your UAE gratuity after 8 years on 6,000. Why so much?",
+  "caption": "After 5 years your UAE gratuity counts 30 days a year, not 21 👇\nHow to calculate it: https://gulfdues.com/guides/how-to-calculate-eosb-uae/\nArticle 51: 21 days of basic salary for each of the first 5 years, 30 days for each year after, at most 2 years of wage. Basic AED 6,000, 8 years: AED 39,000. Estimate, your employer or MOHRE gives the final figure.\n\n#uae #dubai #abudhabi #gratuity #eosb #endofservice #uaejobs #uaelabourlaw #expatlife",
+  "scenes": [
+    {
+      "type": "hook",
+      "text": "AED 39,000",
+      "sub": "UAE gratuity, 8 years on a AED 6,000 basic",
+      "sec": 4,
+      "say": "Thirty-nine thousand dirhams: your U.A.E. gratuity after eight years on six thousand. Why so much?"
+    },
+    {
+      "type": "steps",
+      "title": "The rule (Article 51)",
+      "items": [
+        "Basic ÷ 30 = daily wage",
+        "21 days a year for 5 years",
+        "30 days a year after that"
+      ],
+      "sec": 6,
+      "say": "Basic divided by thirty. Twenty-one days a year for five years, then thirty days a year."
+    },
+    {
+      "type": "chart",
+      "title": "Basic AED 6,000, 8 years",
+      "bars": [
+        [
+          "First 5 years",
+          21000
+        ],
+        [
+          "Next 3 years",
+          18000
+        ]
+      ],
+      "unit": "AED",
+      "sec": 6,
+      "say": "Two hundred a day. Five years: twenty-one thousand. Three more years: eighteen thousand. An estimate."
+    },
+    {
+      "type": "steps",
+      "title": "Check your figure",
+      "items": [
+        "Basic only, not housing",
+        "Unpaid leave days come off",
+        "Never above 2 years of basic"
+      ],
+      "sec": 5,
+      "say": "Basic only, and never more than two years of basic."
+    },
+    {
+      "type": "cta",
+      "text": "Check yours free",
+      "url": "gulfdues.com",
+      "sec": 4,
+      "say": "Check yours free on gulf dues dot com, and subscribe for more U.A.E. rules."
+    }
+  ],
+  "voice": "am_adam"
+}

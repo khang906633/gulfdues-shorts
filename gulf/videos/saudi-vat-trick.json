@@ -1,0 +1,41 @@
+{
+  "slug": "saudi-vat-trick",
+  "caption": "Price is SAR 115 with VAT - how much is the VAT? Not 15% of 115! 👇\nFree VAT calculator + invoice maker: gulfdues.com\n\nVAT inside a price = price × 15 ÷ 115. UAE: price × 5 ÷ 105.\n\n#saudiarabia #vat #ksa #uae #smallbusiness #dubaibusiness #riyadh #zatca #accounting #invoice",
+  "scenes": [
+    {
+      "type": "hook",
+      "text": "SAR 115 including VAT.",
+      "sub": "How much of it is VAT? (It is NOT 15% of 115)",
+      "sec": 3,
+      "say": "A price of one hundred fifteen riyals, including VAT. How much of it is VAT? It is not fifteen percent of one fifteen."
+    },
+    {
+      "type": "steps",
+      "title": "Take VAT out of a price",
+      "items": [
+        "Saudi (15%): price ÷ 1.15",
+        "UAE / Oman (5%): price ÷ 1.05",
+        "The difference is the VAT"
+      ],
+      "sec": 5,
+      "say": "To take VAT out of a price, divide by one point one five in Saudi, or one point zero five in the U.A.E. and Oman. The difference is the VAT."
+    },
+    {
+      "type": "number",
+      "label": "VAT inside SAR 115",
+      "value": 15,
+      "prefix": "SAR ",
+      "note": "115 ÷ 1.15 = 100 without VAT",
+      "sec": 4,
+      "say": "One fifteen divided by one point one five is one hundred. So the VAT is fifteen riyals."
+    },
+    {
+      "type": "cta",
+      "text": "Free VAT calculator + invoice maker",
+      "url": "gulfdues.com",
+      "sec": 3,
+      "say": "Free VAT calculator and invoice maker, on gulf dues dot com."
+    }
+  ],
+  "voice": "am_adam"
+}

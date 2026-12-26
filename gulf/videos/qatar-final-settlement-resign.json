@@ -1,0 +1,68 @@
+{
+  "slug": "qatar-final-settlement-resign",
+  "title": "Qatar final settlement after you resign: QAR 21,525.57 in 3 parts",
+  "page": "/qatar-final-settlement-calculator/",
+  "hook_type": "the-list",
+  "hook_score": 73,
+  "hook": "You resign in Qatar: QAR 21,525.57 in 3 parts. Which could you lose?",
+  "caption": "Resigning in Qatar? Your final settlement is due the next working day 👇\nFree calculator: https://gulfdues.com/qatar-final-settlement-calculator/\nWages on the full wage (Article 66), unused leave on basic (Article 81), gratuity of 3 weeks of basic a year with no cut for resigning (Article 54). Due by the end of the next working day (Article 67). Estimate.\n\n#qatar #doha #qatarjobs #finalsettlement #gratuity #qatarlabourlaw #expatlife #dohajobs",
+  "scenes": [
+    {
+      "type": "hook",
+      "text": "QAR 21,525.57",
+      "sub": "Qatar final settlement after you resign",
+      "sec": 4,
+      "say": "You resign in Qatar: about twenty-one thousand five hundred and twenty-six riyals, in three parts. Which could you lose?"
+    },
+    {
+      "type": "chart",
+      "title": "Basic 5,000, full 7,000, 3.67 years",
+      "bars": [
+        [
+          "Unpaid wage",
+          7000
+        ],
+        [
+          "10 leave days",
+          1666.67
+        ],
+        [
+          "Gratuity",
+          12858.9
+        ]
+      ],
+      "unit": "QAR",
+      "sec": 7,
+      "say": "Unpaid wage: seven thousand. Ten leave days: about one thousand seven hundred. Gratuity: about twelve thousand nine hundred."
+    },
+    {
+      "type": "steps",
+      "title": "The rules",
+      "items": [
+        "Wages on the full wage",
+        "Leave and gratuity on basic",
+        "No cut for resigning (Article 54)"
+      ],
+      "sec": 5,
+      "say": "Wages use the full wage. Leave and gratuity use basic, with no cut for resigning."
+    },
+    {
+      "type": "steps",
+      "title": "When it is due (Article 67)",
+      "items": [
+        "End of the next working day",
+        "7 days only if you skipped notice"
+      ],
+      "sec": 5,
+      "say": "Due by the end of the next working day. An estimate."
+    },
+    {
+      "type": "cta",
+      "text": "Check yours free",
+      "url": "gulfdues.com",
+      "sec": 4,
+      "say": "Check yours free on gulf dues dot com, and subscribe for more Qatar rules."
+    }
+  ],
+  "voice": "am_adam"
+}

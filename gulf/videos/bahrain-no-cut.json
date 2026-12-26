@@ -1,0 +1,68 @@
+{
+  "slug": "bahrain-no-cut",
+  "title": "Bahrain gratuity on resignation: no cut, BHD 1,800 after 6 years",
+  "page": "/bahrain-gratuity-calculator/",
+  "hook_type": "contrarian-flip",
+  "hook_score": 62,
+  "hook": "You think you lose gratuity when you resign? Not in Bahrain. Why you keep BHD 1,800.",
+  "caption": "Resigning in Bahrain does not cut your leaving indemnity 👇\nFree calculator: https://gulfdues.com/bahrain-gratuity-calculator/\nArticle 116: half a month of wage a year for the first 3 years, then a month a year. Lost only on dismissal under Article 107. Estimate, your SIO statement shows the final figure.\n\n#bahrain #manama #gratuity #bahrainjobs #endofservice #bahrainlabourlaw #expatlife #resignation #sio",
+  "scenes": [
+    {
+      "type": "hook",
+      "text": "Resigning cuts your gratuity?",
+      "sub": "Not in Bahrain. You keep all of it.",
+      "sec": 4,
+      "say": "You think you lose gratuity when you resign? Not in Bahrain. Here is why you keep it all."
+    },
+    {
+      "type": "steps",
+      "title": "Leaving indemnity (Article 116)",
+      "items": [
+        "First 3 years: half a month each",
+        "After that: a full month each",
+        "Resign or not: the same amount"
+      ],
+      "sec": 6,
+      "say": "First three years, half a month each. After that, a full month. Resign or not, the same."
+    },
+    {
+      "type": "chart",
+      "title": "Wage BHD 400, 6 years",
+      "bars": [
+        [
+          "Years 1 to 3",
+          600
+        ],
+        [
+          "Years 4 to 6",
+          1200
+        ],
+        [
+          "Total",
+          1800
+        ]
+      ],
+      "unit": "BHD",
+      "sec": 5,
+      "say": "Four hundred dinars, six years: one thousand eight hundred dinars."
+    },
+    {
+      "type": "steps",
+      "title": "Good to know",
+      "items": [
+        "Expatriates claim it from the SIO",
+        "Lost only on dismissal under Article 107"
+      ],
+      "sec": 5,
+      "say": "Expatriates claim it from the S.I.O. Lost only on dismissal under Article one hundred and seven."
+    },
+    {
+      "type": "cta",
+      "text": "Check yours free",
+      "url": "gulfdues.com",
+      "sec": 3,
+      "say": "Check yours free on gulf dues dot com."
+    }
+  ],
+  "voice": "am_adam"
+}

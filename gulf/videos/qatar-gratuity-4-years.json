@@ -1,0 +1,56 @@
+{
+  "slug": "qatar-gratuity-4-years",
+  "title": "Qatar gratuity after 4 years on QAR 6,000: how much?",
+  "page": "/qatar-gratuity-calculator/",
+  "hook_type": "the-direct-address",
+  "hook_score": 76,
+  "hook": "You work in Qatar 4 years on QAR 6,000. How much gratuity before you leave?",
+  "caption": "Leaving Qatar after 4 years? This is the least gratuity the law gives you 👇\nFree calculator: https://gulfdues.com/qatar-gratuity-calculator/\nArticle 54: at least 3 weeks of your last basic wage for each year, from 1 year of service. Lost only on dismissal under Article 61. Estimate, your contract may give more.\n\n#qatar #doha #gratuity #qatarjobs #qatarlabourlaw #endofservice #expatlife #dohajobs #finalsettlement",
+  "scenes": [
+    {
+      "type": "hook",
+      "text": "4 years in Qatar on QAR 6,000?",
+      "sub": "How much gratuity before you leave?",
+      "sec": 4,
+      "say": "You work in Qatar four years on six thousand Qatari riyals. How much gratuity before you leave?"
+    },
+    {
+      "type": "steps",
+      "title": "The rule (Article 54)",
+      "items": [
+        "From 1 year of service",
+        "At least 3 weeks a year",
+        "On your last basic wage"
+      ],
+      "sec": 5,
+      "say": "After one year, at least three weeks of basic for each year."
+    },
+    {
+      "type": "number",
+      "label": "Basic QAR 6,000, 4 years",
+      "value": 16800,
+      "prefix": "QAR ",
+      "note": "200 a day × 21 days × 4 years",
+      "sec": 5,
+      "say": "Two hundred riyals a day, times twenty-one days, times four years: sixteen thousand eight hundred."
+    },
+    {
+      "type": "steps",
+      "title": "Resigning? You keep it",
+      "items": [
+        "No cut for resigning",
+        "Lost only on dismissal under Article 61"
+      ],
+      "sec": 4,
+      "say": "Resigning does not cut it. Only dismissal under Article sixty-one."
+    },
+    {
+      "type": "cta",
+      "text": "Check yours free",
+      "url": "gulfdues.com",
+      "sec": 3,
+      "say": "Check yours free on gulf dues dot com."
+    }
+  ],
+  "voice": "am_adam"
+}
