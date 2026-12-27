@@ -1,0 +1,59 @@
+{
+  "slug": "bahrain-notice-10-days-owe-333",
+  "title": "Bahrain notice period: quit 10 days in and owe BHD 333.33",
+  "page": "/guides/bahrain-notice-period-rules/",
+  "hook_type": "the-warning",
+  "hook_score": 77,
+  "hook": "Warning: you stop work 10 days into your Bahrain notice, you owe BHD 333.33. But why?",
+  "embed_after": "20 × 500 ÷ 30 = **BHD 333.33** owed to the employer",
+  "caption": "Leaving your Bahrain job before the notice ends? 👇\nFree guide: https://gulfdues.com/guides/bahrain-notice-period-rules/\nArticle 99: 30 days of notice from either side, and the side that skips days pays the wage for them. Basic BHD 500, stop after 10 days: 20 x 500 ÷ 30 = BHD 333.33. Estimate.\n\n#bahrain #manama #bahrainjobs #noticeperiod #bahrainlabourlaw #resignation #expatlife #workerrights",
+  "experiment": "E2-angle:B",
+  "look": "dark",
+  "scenes": [
+    {
+      "type": "hook",
+      "text": "BHD 333.33",
+      "sub": "owed if you quit 10 days into notice",
+      "sec": 4,
+      "say": "Three hundred and thirty-three dinars, if you quit your notice early."
+    },
+    {
+      "type": "steps",
+      "title": "The rule (Article 99)",
+      "items": [
+        "30 days of notice, either side",
+        "Skip days: pay the wage for them"
+      ],
+      "sec": 6,
+      "say": "Article ninety-nine. Either side gives thirty days of notice. The side that skips days pays the wage for the days missing."
+    },
+    {
+      "type": "steps",
+      "title": "Basic BHD 500, stop after 10 days",
+      "items": [
+        "20 days not served",
+        "20 × 500 ÷ 30 = BHD 333.33"
+      ],
+      "sec": 7,
+      "say": "Basic five hundred dinars. You stop after ten days, so twenty days are not served. Twenty times five hundred, divided by thirty, is about three hundred and thirty-three dinars."
+    },
+    {
+      "type": "steps",
+      "title": "Before you stop",
+      "items": [
+        "Owed unless the employer lets you off",
+        "Or serve the full 30 days"
+      ],
+      "sec": 5,
+      "say": "You owe it unless the employer lets you off. If it does not, serve the full thirty days."
+    },
+    {
+      "type": "cta",
+      "text": "Check yours free",
+      "url": "gulfdues.com",
+      "sec": 4,
+      "say": "Check yours free on gulf dues dot com, and subscribe for more Bahrain rules."
+    }
+  ],
+  "voice": "am_adam"
+}

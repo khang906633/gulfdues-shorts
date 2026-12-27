@@ -1,0 +1,58 @@
+{
+  "slug": "qatar-exit-permit-5-percent",
+  "title": "Qatar exit permit: not needed, only 5% of staff can be listed",
+  "page": "/guides/exit-permit-qatar/",
+  "hook_type": "the-direct-address",
+  "hook_score": 73,
+  "hook": "You work in Qatar and want to leave? Your employer can stop at most 5% of its staff, but how?",
+  "embed_after": "How we checked: 120 × 0.05 = 6, and 6 ÷ 120 = 5%.",
+  "caption": "Do you still need an exit permit in Qatar? 👇\nFree guide: https://gulfdues.com/guides/exit-permit-qatar/\nLaw 21 of 2015, Article 7 (2018 text): workers under the Labour Law can leave without the employer's permission. Only an approved list of up to 5% of staff needs approval, and an appeal is decided in 3 working days. Estimate. Check your own status on Metrash.\n\n#qatar #doha #exitpermit #qatarjobs #qatarlabourlaw #metrash #expatlife #workerrights",
+  "experiment": "E2-angle:B",
+  "look": "dark",
+  "scenes": [
+    {
+      "type": "hook",
+      "text": "5%",
+      "sub": "the most staff a Qatar employer can stop from leaving",
+      "sec": 4,
+      "say": "Five percent: the most staff a Qatar employer can stop leaving."
+    },
+    {
+      "type": "steps",
+      "title": "The rule (Law 21 of 2015, Art. 7)",
+      "items": [
+        "Most workers: no exit permit",
+        "Employer list: 5% at most, approved first"
+      ],
+      "sec": 7,
+      "say": "Article seven, as changed in twenty eighteen. Most workers can leave Qatar without the employer's permission. An employer can list only up to five percent of its staff, approved in advance."
+    },
+    {
+      "type": "number",
+      "label": "A company of 120 workers",
+      "value": 6,
+      "prefix": "",
+      "note": "120 × 5% = 6 people at most",
+      "sec": 5,
+      "say": "A company of one hundred and twenty workers can list six people at most."
+    },
+    {
+      "type": "steps",
+      "title": "Stopped anyway?",
+      "items": [
+        "Ask your employer why, in writing",
+        "Appeal: decided in 3 working days"
+      ],
+      "sec": 6,
+      "say": "If you cannot leave, ask your employer why, in writing. Then appeal to the Exit Appeals Committee. It must decide within three working days."
+    },
+    {
+      "type": "cta",
+      "text": "Check yours free",
+      "url": "gulfdues.com",
+      "sec": 4,
+      "say": "Check yours free on gulf dues dot com, and subscribe for more Qatar rules."
+    }
+  ],
+  "voice": "am_adam"
+}

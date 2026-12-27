@@ -1,0 +1,58 @@
+{
+  "slug": "saudi-hrsd-claim-12-months-8000",
+  "title": "HRSD complaint: 12 months to claim SAR 8,000 unpaid wages",
+  "page": "/guides/hrsd-complaint/",
+  "hook_type": "the-reveal",
+  "hook_score": 73,
+  "hook": "You have only 12 months to claim SAR 8,000 of unpaid wages in Saudi. Then you can lose it. Why?",
+  "embed_after": "**Example of Article 94:**",
+  "caption": "Left a Saudi job with wages unpaid? 👇\nFree guide: https://gulfdues.com/guides/hrsd-complaint/\nArticle 234: the labour court does not accept a claim after 12 months from the end of the job, unless it accepts your excuse or the employer admits it. 2 months unpaid on SAR 4,000 = SAR 8,000. HRSD Friendly Settlement is free. Estimate.\n\n#saudi #saudiarabia #hrsd #labourcomplaint #riyadh #jeddah #ksajobs #saudilabourlaw #expatlife",
+  "experiment": "E2-angle:B",
+  "look": "dark",
+  "scenes": [
+    {
+      "type": "hook",
+      "text": "12 months",
+      "sub": "to claim after your Saudi job ends",
+      "sec": 4,
+      "say": "Twelve months to claim after your Saudi job ends."
+    },
+    {
+      "type": "steps",
+      "title": "The rule (Article 234)",
+      "items": [
+        "Claim within 12 months of the end",
+        "Later: the court can refuse it"
+      ],
+      "sec": 7,
+      "say": "Article two hundred and thirty-four. The labour court does not accept a claim after twelve months from the end of the job, unless it accepts your excuse or the employer admits the right."
+    },
+    {
+      "type": "number",
+      "label": "2 months unpaid on SAR 4,000",
+      "value": 8000,
+      "prefix": "SAR ",
+      "note": "Claim it in time",
+      "sec": 5,
+      "say": "Two months unpaid on a four thousand riyal wage is eight thousand riyals. Claim it in time."
+    },
+    {
+      "type": "steps",
+      "title": "File free with HRSD",
+      "items": [
+        "Friendly Settlement, online, free",
+        "Court may fine the employer up to double"
+      ],
+      "sec": 6,
+      "say": "File free with H.R.S.D.'s Friendly Settlement. For delayed wages, the court may also fine the employer up to double, sixteen thousand riyals."
+    },
+    {
+      "type": "cta",
+      "text": "Check yours free",
+      "url": "gulfdues.com",
+      "sec": 4,
+      "say": "Check yours free on gulf dues dot com, and subscribe for more Saudi rules."
+    }
+  ],
+  "voice": "am_adam"
+}

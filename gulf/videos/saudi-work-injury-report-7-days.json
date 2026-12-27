@@ -1,0 +1,58 @@
+{
+  "slug": "saudi-work-injury-report-7-days",
+  "title": "Saudi work injury: tell your employer within 7 days",
+  "page": "/guides/work-injury-compensation-saudi/",
+  "hook_type": "the-clock",
+  "hook_score": 70,
+  "hook": "You have 7 days to report a Saudi work injury, or you lose the allowance. Do you know why?",
+  "embed_after": "Tell your employer within 7 days of the injury, even if you keep working.",
+  "caption": "Hurt at work in Saudi? Report it within 7 days 👇\nFree guide: https://gulfdues.com/guides/work-injury-compensation-saudi/\nGOSI Occupational Hazards Benefits Regulation, Articles 1 and 38: tell your employer within 7 days, and the employer reports to GOSI within 3. Tell late and you lose the daily allowance for the days before. Example: 20 days x SAR 100 = SAR 2,000. Estimate.\n\n#saudi #saudiarabia #gosi #workinjury #riyadh #jeddah #ksajobs #saudilabourlaw #expatlife",
+  "experiment": "E2-angle:B",
+  "look": "dark",
+  "scenes": [
+    {
+      "type": "hook",
+      "text": "7 days",
+      "sub": "to tell your employer about a work injury in Saudi",
+      "sec": 4,
+      "say": "Seven days to tell your employer about a Saudi work injury."
+    },
+    {
+      "type": "steps",
+      "title": "The rule (GOSI, Articles 1 and 38)",
+      "items": [
+        "You: tell your employer in 7 days",
+        "Employer: tells GOSI in 3 days"
+      ],
+      "sec": 6,
+      "say": "Under the GOSI rules, tell your employer within seven days, even if you keep working. Your employer then reports it to GOSI within three days."
+    },
+    {
+      "type": "number",
+      "label": "20 days off, SAR 100 a day",
+      "value": 2000,
+      "prefix": "SAR ",
+      "note": "Daily allowance: 20 × SAR 100",
+      "sec": 6,
+      "say": "Off work for twenty days on a daily wage of one hundred riyals? The daily allowance is about two thousand riyals."
+    },
+    {
+      "type": "steps",
+      "title": "Miss the 7 days",
+      "items": [
+        "Never told: no daily allowance",
+        "Told late: nothing for the days before"
+      ],
+      "sec": 6,
+      "say": "If you never tell your employer, you cannot claim the allowance. If you tell them late, you lose it for the days before you reported."
+    },
+    {
+      "type": "cta",
+      "text": "Check yours free",
+      "url": "gulfdues.com",
+      "sec": 4,
+      "say": "Check yours free on gulf dues dot com, and subscribe for more Saudi rules."
+    }
+  ],
+  "voice": "am_adam"
+}

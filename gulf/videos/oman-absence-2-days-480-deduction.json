@@ -1,0 +1,72 @@
+{
+  "slug": "oman-absence-2-days-480-deduction",
+  "title": "Oman salary deduction for 2 days absence on OMR 480: OMR 38",
+  "page": "/guides/salary-deductions-oman/",
+  "hook_type": "contrarian-flip",
+  "hook_score": 76,
+  "hook": "You do not lose a week of pay for 2 days off in Oman. You lose OMR 38. Why not more?",
+  "embed_after": "- Unpaid in all: **OMR 38.000**",
+  "caption": "Oman: 2 days off and 3 hours late on OMR 480? 👇\nFree guide: https://gulfdues.com/guides/salary-deductions-oman/\nArticle 97: absent without an excuse, you are paid only for the hours worked. One day 480 ÷ 30 = OMR 16, one hour OMR 2. 2 days + 3 hours = OMR 38, so the month pays OMR 442. Estimate.\n\n#oman #muscat #omanjobs #salarydeduction #omanlabourlaw #expatlife #workerrights #gulfjobs",
+  "experiment": "E2-angle:A",
+  "look": "dark",
+  "scenes": [
+    {
+      "type": "hook",
+      "text": "OMR 38",
+      "sub": "Oman pay cut: 2 days off, 3 hours late",
+      "sec": 4,
+      "say": "Thirty-eight rials. Your Oman pay cut for two days off."
+    },
+    {
+      "type": "steps",
+      "title": "The case",
+      "items": [
+        "Gross wage OMR 480",
+        "One day: 480 ÷ 30 = OMR 16",
+        "One hour: 16 ÷ 8 = OMR 2"
+      ],
+      "sec": 6,
+      "say": "Gross wage four hundred and eighty rials. One day is four hundred and eighty divided by thirty, sixteen rials. One hour is two rials."
+    },
+    {
+      "type": "chart",
+      "title": "Unpaid this month",
+      "bars": [
+        [
+          "2 days",
+          32
+        ],
+        [
+          "3 hours",
+          6
+        ],
+        [
+          "Total",
+          38
+        ]
+      ],
+      "unit": "OMR",
+      "sec": 6,
+      "say": "Two days missed, thirty-two rials. Three hours late, six rials. Thirty-eight in all, so the month pays four hundred and forty-two rials."
+    },
+    {
+      "type": "steps",
+      "title": "The rule (Article 97)",
+      "items": [
+        "Pay only for hours worked",
+        "A fine would be separate",
+        "Written court summons: no cut"
+      ],
+      "sec": 6,
+      "say": "Article ninety-seven. Absent without an excuse, you are paid only for the hours you worked. A day you are summoned in writing to a court is not cut."
+    },
+    {
+      "type": "cta",
+      "text": "Check yours free",
+      "url": "gulfdues.com",
+      "sec": 4,
+      "say": "Check yours free on gulf dues dot com, and subscribe for more Oman rules."
+    }
+  ],
+  "voice": "am_adam"
+}

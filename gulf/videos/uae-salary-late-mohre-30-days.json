@@ -1,0 +1,60 @@
+{
+  "slug": "uae-salary-late-mohre-30-days",
+  "title": "UAE salary not paid: file a MOHRE complaint within 30 days",
+  "page": "/guides/mohre-complaint/",
+  "hook_type": "the-deadline",
+  "hook_score": 82,
+  "hook": "Your UAE salary is late? You have 30 days to file with MOHRE, before you lose time. Which day?",
+  "embed_after": "**Example:** February's salary is due on 1 March 2026.",
+  "caption": "UAE salary not paid? File within 30 days 👇\nFree guide: https://gulfdues.com/guides/mohre-complaint/\nMinisterial Resolution 782 of 2023: a complaint is filed within 30 days of the breach. Salary due 1 March: work permits stop 6 March, file by 31 March. MOHRE may order your wage paid for up to 2 months while it runs (Article 54(5)). Estimate.\n\n#uae #dubai #abudhabi #mohre #salarynotpaid #mohrecomplaint #uaejobs #uaelabourlaw #expatlife",
+  "experiment": "E2-angle:B",
+  "look": "dark",
+  "scenes": [
+    {
+      "type": "hook",
+      "text": "30 days",
+      "sub": "to file with MOHRE when your salary is not paid",
+      "sec": 4,
+      "say": "Thirty days to file with M.O.H.R.E. when your salary stops."
+    },
+    {
+      "type": "steps",
+      "title": "The rule (Resolution 782 of 2023)",
+      "items": [
+        "File within 30 days of the breach",
+        "No fee, call 80084"
+      ],
+      "sec": 6,
+      "say": "Ministerial Resolution seven eight two of twenty twenty-three. File within thirty days of the employer breaking its duty. M.O.H.R.E. lists no fee."
+    },
+    {
+      "type": "steps",
+      "title": "Salary due 1 March, not paid",
+      "items": [
+        "6 March: no new work permits",
+        "17 March: dispute registered (25+ staff)",
+        "31 March: file by this date"
+      ],
+      "sec": 8,
+      "say": "Say February's salary is due on the first of March and is not paid. New work permits stop on the sixth. At a company of twenty-five or more, a dispute is registered on the seventeenth. In a smaller company, file yourself by the thirty-first."
+    },
+    {
+      "type": "steps",
+      "title": "While it runs",
+      "items": [
+        "MOHRE may order your wage paid",
+        "For up to 2 months (Art. 54(5))"
+      ],
+      "sec": 5,
+      "say": "If your wage stops because of the dispute, M.O.H.R.E. may make the employer pay it for up to two months while it runs."
+    },
+    {
+      "type": "cta",
+      "text": "Check yours free",
+      "url": "gulfdues.com",
+      "sec": 4,
+      "say": "Check yours free on gulf dues dot com, and subscribe for more U.A.E. rules."
+    }
+  ],
+  "voice": "am_adam"
+}

@@ -1,0 +1,62 @@
+{
+  "slug": "kuwait-sick-leave-30-days-400",
+  "title": "Kuwait sick leave pay for 30 days on KWD 400 wage: KWD 384.615",
+  "page": "/guides/sick-leave-kuwait/",
+  "hook_type": "the-question",
+  "hook_score": 64,
+  "hook": "You are off sick 30 days in Kuwait on KWD 400. How much do you lose? KWD 76.923.",
+  "embed_after": "Your normal pay for those 30 days would be 30 × 15.385 = KWD 461.538.",
+  "caption": "30 sick days in Kuwait on a KWD 400 wage? 👇\nFree guide: https://gulfdues.com/guides/sick-leave-kuwait/\nArticle 69: days 1 to 15 full pay, 16 to 25 at 75%, 26 to 35 at 50%. A day is 400 ÷ 26 = KWD 15.385, so 30 days pay like 25 days = KWD 384.615. Estimate.\n\n#kuwait #kuwaitjobs #sickleave #kuwaitlabourlaw #kuwaitcity #expatlife #workerrights #gulfjobs",
+  "experiment": "E2-angle:A",
+  "look": "dark",
+  "scenes": [
+    {
+      "type": "hook",
+      "text": "KWD 384.615",
+      "sub": "Kuwait sick pay, 30 days on KWD 400",
+      "sec": 4,
+      "say": "Three hundred and eighty-four dinars, for thirty sick days in Kuwait."
+    },
+    {
+      "type": "steps",
+      "title": "The rule (Article 69)",
+      "items": [
+        "Days 1 to 15: full pay",
+        "Days 16 to 25: 75%",
+        "Days 26 to 35: 50%",
+        "Days 36 to 45: 25%"
+      ],
+      "sec": 6,
+      "say": "Article sixty-nine. The first fifteen sick days are on full pay. Then seventy-five percent, then fifty, then twenty-five. After day forty-five, no pay."
+    },
+    {
+      "type": "steps",
+      "title": "30 days on KWD 400",
+      "items": [
+        "One day: 400 ÷ 26 = KWD 15.385",
+        "Paid like 25 full days",
+        "25 × 15.385 = KWD 384.615"
+      ],
+      "sec": 7,
+      "say": "One day is four hundred divided by twenty-six, fifteen dinars three hundred and eighty-five fils. Thirty sick days pay like twenty-five full days. That is three hundred and eighty-four dinars six hundred and fifteen fils."
+    },
+    {
+      "type": "steps",
+      "title": "What it costs you",
+      "items": [
+        "Normal pay: KWD 461.538",
+        "You lose KWD 76.923"
+      ],
+      "sec": 5,
+      "say": "Normal pay for those thirty days is four hundred and sixty-one dinars. So the illness costs you about seventy-seven dinars."
+    },
+    {
+      "type": "cta",
+      "text": "Check yours free",
+      "url": "gulfdues.com",
+      "sec": 4,
+      "say": "Check yours free on gulf dues dot com, and subscribe for more Kuwait rules."
+    }
+  ],
+  "voice": "am_adam"
+}

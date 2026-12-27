@@ -1,0 +1,67 @@
+{
+  "slug": "qatar-ramadan-overtime-48-hours-3000",
+  "title": "Qatar Ramadan overtime for 48 hours on QAR 3,000 basic: QAR 750",
+  "page": "/guides/ramadan-working-hours-gulf/",
+  "hook_type": "the-comparison",
+  "hook_score": 63,
+  "hook": "You work 8 hours in Qatar's Ramadan? Your overtime is QAR 750 or QAR 1,000, but which?",
+  "embed_after": "then × 48 = **QAR 1,000.00**",
+  "caption": "Kept on 8 hours a day in Qatar's Ramadan? 👇\nFree guide: https://gulfdues.com/guides/ramadan-working-hours-gulf/\nArticles 73 and 74: Ramadan is 6 hours a day for all workers, extra hours pay basic plus at least 25%. 48 hours on QAR 3,000: QAR 750 on an 8-hour day, QAR 1,000 on a 6-hour day. Estimate.\n\n#qatar #doha #ramadan #overtime #qatarjobs #qatarlabourlaw #ramadan2027 #expatlife",
+  "experiment": "E2-angle:A",
+  "look": "dark",
+  "scenes": [
+    {
+      "type": "hook",
+      "text": "QAR 750",
+      "sub": "Qatar Ramadan overtime, 48 hours, QAR 3,000 basic",
+      "sec": 4,
+      "say": "Seven hundred and fifty riyals. Your Ramadan overtime in Qatar."
+    },
+    {
+      "type": "steps",
+      "title": "The rule (Articles 73 and 74)",
+      "items": [
+        "Ramadan: 6 hours a day, all workers",
+        "Extra hours: basic plus at least 25%"
+      ],
+      "sec": 6,
+      "say": "Articles seventy-three and seventy-four. In Ramadan the day is six hours, for all workers. Hours above that pay the basic wage plus at least twenty-five percent."
+    },
+    {
+      "type": "steps",
+      "title": "8 hours, 6 days, 4 weeks",
+      "items": [
+        "2 × 6 × 4 = 48 extra hours",
+        "3,000 ÷ 30 ÷ 8 = QAR 12.50 an hour",
+        "12.50 × 1.25 × 48 = QAR 750"
+      ],
+      "sec": 7,
+      "say": "Two extra hours, six days, four weeks: forty-eight hours. Three thousand, divided by thirty, then by eight, is twelve riyals fifty an hour. Times one point two five, times forty-eight. Seven hundred and fifty riyals."
+    },
+    {
+      "type": "chart",
+      "title": "Same 48 hours, two readings",
+      "bars": [
+        [
+          "8-hour day",
+          750
+        ],
+        [
+          "6-hour day",
+          1000
+        ]
+      ],
+      "unit": "QAR",
+      "sec": 6,
+      "say": "Worked out on a six-hour day, the same hours pay one thousand riyals. The law does not say which, so ask your H.R."
+    },
+    {
+      "type": "cta",
+      "text": "Check yours free",
+      "url": "gulfdues.com",
+      "sec": 4,
+      "say": "Check yours free on gulf dues dot com, and subscribe for more Qatar rules."
+    }
+  ],
+  "voice": "am_adam"
+}
